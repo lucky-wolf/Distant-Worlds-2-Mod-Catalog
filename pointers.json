@@ -2,6 +2,10 @@
   "repos": [],
   "blocked": [],
   "gitlab": [],
+  "approvedKeys": {},
+  "approvedAuthors": {},
+  "approvedSteamIds": {},
+  "keySuccessors": {},
   "approved": {
     "363fba16-301d-41d4-979e-3432c10cbd59": "lucky-wolf/Distant-Worlds-2-Mods"
   }

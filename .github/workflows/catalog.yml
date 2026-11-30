@@ -16,6 +16,7 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
+      - run: pip install "cryptography>=42"
       - run: python build-index.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
