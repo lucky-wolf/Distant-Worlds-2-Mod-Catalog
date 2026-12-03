@@ -34,6 +34,9 @@ the holder of K1 chose K2. The owner can also approve a move by hand, for a key 
 in pointers.json, which counts the same here and is published in the index (the launcher only mentions it, and still asks).
 The listing keeps only "signedBy" (with "steamId" when the key names one, and the successions that verify); the "signature" itself is dropped (the zip carries it, and the launcher checks the files against it).
 
+Big zips: a manifest with "parts" (name, size, sha256 of each piece of a zip over GitHub's 2 GiB limit) is listed with "parts" holding each
+piece's download address, in order; "size" and "sha256" stay those of the joined zip. Download counts come from the first part.
+
 Usage: python build-index.py [--out index.json]   (GITHUB_TOKEN raises the API rate limit)
 """
 
@@ -373,7 +376,20 @@ def main() -> int:
                 if handovers:
                     manifest["signedBy"]["successions"] = handovers
             uid = manifest["uid"].strip().lower()
-            zip_asset = assets.get(manifest.get("zip", ""))
+            # A zip over GitHub's 2 GiB file limit is released in parts (<tag>.zip.001, .002 ...), listed in the manifest in order with each
+            # part's size and hash; the launcher joins them. downloadUrl is then the first part (an old launcher that tries it fails its size
+            # check, and the manifest's minLauncherVersion keeps it from trying), and "parts" carries every address.
+            parts = manifest.get("parts")
+            part_assets = None
+            if parts is not None:
+                part_assets = [assets.get(p.get("name", "")) if isinstance(p, dict) else None for p in parts] if isinstance(parts, list) and len(parts) >= 2 else None
+                if not part_assets or any(a is None for a in part_assets) or any(a["size"] != p["size"] for a, p in zip(part_assets, parts)):
+                    print(f"skipped {repo} {release['tag_name']}: its parts are not all there with the sizes the manifest lists", file=sys.stderr)
+                    continue
+                if sum(p["size"] for p in parts) != manifest.get("size"):
+                    print(f"skipped {repo} {release['tag_name']}: its parts do not add up to the zip's size", file=sys.stderr)
+                    continue
+            zip_asset = part_assets[0] if part_assets else assets.get(manifest.get("zip", ""))
             if not zip_asset:
                 continue
             entry = mods.setdefault((repo, uid), {"downloads": 0, "peak": 0, "latest": None, "first": release["published_at"]})
@@ -389,6 +405,7 @@ def main() -> int:
                     "repo": repo,
                     "releaseUrl": release["html_url"],
                     "downloadUrl": zip_asset["browser_download_url"],
+                    **({"parts": [{"url": a["browser_download_url"], "size": p["size"], "sha256": p["sha256"]} for a, p in zip(part_assets, parts)]} if part_assets else {}),
                     "previewUrl": preview_asset["browser_download_url"] if preview_asset else None,
                     "publishedAt": published,
                     "latestDownloads": zip_asset["download_count"],
