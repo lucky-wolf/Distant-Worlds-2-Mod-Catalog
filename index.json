@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T18:30:17Z",
+  "generated": "2026-12-13T19:25:13Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.preview.jpg",
       "publishedAt": "2026-12-13T17:28:26Z",
-      "latestDownloads": 1,
-      "downloads": 355,
+      "latestDownloads": 2,
+      "downloads": 356,
       "peakDownloads": 21
     },
     {
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.preview.jpg",
       "publishedAt": "2026-12-13T16:24:09Z",
-      "latestDownloads": 4,
-      "downloads": 253,
+      "latestDownloads": 5,
+      "downloads": 254,
       "peakDownloads": 24
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.preview.jpg",
       "publishedAt": "2026-12-13T16:29:04Z",
-      "latestDownloads": 2,
-      "downloads": 91,
+      "latestDownloads": 3,
+      "downloads": 92,
       "peakDownloads": 31
     },
     {
@@ -2211,8 +2211,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.preview.jpg",
       "publishedAt": "2026-12-13T17:28:40Z",
-      "latestDownloads": 1,
-      "downloads": 230,
+      "latestDownloads": 2,
+      "downloads": 231,
       "peakDownloads": 23
     },
     {
