@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T20:27:41Z",
+  "generated": "2026-12-13T21:25:57Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.preview.jpg",
       "publishedAt": "2026-12-13T17:28:26Z",
-      "latestDownloads": 3,
-      "downloads": 357,
+      "latestDownloads": 4,
+      "downloads": 358,
       "peakDownloads": 21
     },
     {
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.1/DW2R-Flags-v1.1.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.1/DW2R-Flags-v1.1.1.preview.jpg",
       "publishedAt": "2026-12-11T20:29:47Z",
-      "latestDownloads": 14,
-      "downloads": 91,
+      "latestDownloads": 15,
+      "downloads": 92,
       "peakDownloads": 19
     },
     {
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.preview.jpg",
       "publishedAt": "2026-12-13T16:24:09Z",
-      "latestDownloads": 6,
-      "downloads": 255,
+      "latestDownloads": 7,
+      "downloads": 256,
       "peakDownloads": 24
     },
     {
@@ -742,6 +742,41 @@
     },
     {
       "schema": 1,
+      "id": "DW2R-Ship-Textures-Ikkuro",
+      "uid": "dbfda4f4-1d66-4a14-bca3-0ac31c97b653",
+      "name": "DW2R-Ship-Textures-Ikkuro",
+      "kinds": [
+        "art"
+      ],
+      "version": "1.0.0",
+      "tag": "DW2R-Ship-Textures-Ikkuro-v1.0.0",
+      "author": "salemonz",
+      "shortDescription": "",
+      "workshopId": 3855812183,
+      "minLauncherVersion": "",
+      "tags": [],
+      "dependencies": [],
+      "zip": "DW2R-Ship-Textures-Ikkuro-v1.0.0.zip",
+      "size": 339852755,
+      "sha256": "d870007e4a89caa5ad9e16e81e738b293c4467cd35c4f38e336e7fc9d9be9d0f",
+      "publishedUtc": "2026-12-13T20:27:31Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "4fd83d820b62f292a39f8aedf4913000",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEF+8R5cKM/CSswV3qHnZqUUFMaAhY1o4DFIufCKXGYlxXcm9m6KZvfVYBnqmFrmFqxoZ5trRe580zkrd+XYmT8Q==",
+        "steamId": "76561197977624745"
+      },
+      "repo": "salemonz/DW2-Refreshed",
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Ikkuro-v1.0.0",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Ikkuro-v1.0.0/DW2R-Ship-Textures-Ikkuro-v1.0.0.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Ikkuro-v1.0.0/DW2R-Ship-Textures-Ikkuro-v1.0.0.preview.jpg",
+      "publishedAt": "2026-12-13T20:27:58Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
+    },
+    {
+      "schema": 1,
       "id": "DW2R-Ship-Textures-Mortalen",
       "uid": "3139c907-e556-437d-ba30-8dbee15dd8da",
       "name": "DW2R-Ship-Textures-Mortalen",
@@ -1032,8 +1067,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.preview.jpg",
       "publishedAt": "2026-12-12T19:59:53Z",
-      "latestDownloads": 14,
-      "downloads": 222,
+      "latestDownloads": 15,
+      "downloads": 223,
       "peakDownloads": 19
     },
     {
@@ -1376,8 +1411,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.15/Positronic-Matrix-v1.0.15.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.15/Positronic-Matrix-v1.0.15.preview.png",
       "publishedAt": "2026-12-11T21:34:23Z",
-      "latestDownloads": 18,
-      "downloads": 174,
+      "latestDownloads": 19,
+      "downloads": 175,
       "peakDownloads": 26
     },
     {
@@ -1489,8 +1524,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.77/Settings-Keeper-v1.0.77.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.77/Settings-Keeper-v1.0.77.preview.jpg",
       "publishedAt": "2026-12-13T06:11:44Z",
-      "latestDownloads": 9,
-      "downloads": 297,
+      "latestDownloads": 10,
+      "downloads": 298,
       "peakDownloads": 17
     },
     {
@@ -2211,8 +2246,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.preview.jpg",
       "publishedAt": "2026-12-13T17:28:40Z",
-      "latestDownloads": 3,
-      "downloads": 232,
+      "latestDownloads": 4,
+      "downloads": 233,
       "peakDownloads": 23
     },
     {
