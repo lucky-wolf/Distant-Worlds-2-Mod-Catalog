@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-13T17:24:28Z",
+  "generated": "2026-12-13T18:30:17Z",
   "mods": [
     {
       "schema": 1,
@@ -10,8 +10,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.92",
-      "tag": "Coherent-R-D-v1.0.92",
+      "version": "1.0.93",
+      "tag": "Coherent-R-D-v1.0.93",
       "author": "Mordachai",
       "shortDescription": "Makes the component families in empire policies work the way they read. Adds the families to XL's armor, shields, engines, hyperdrives and reactors, lets an empire that prefers a family still use a clearly better component outside it, and fixes the game's hyperdrive efficiency score. Load it after DW2-XL.",
       "workshopId": 3819331138,
@@ -53,10 +53,10 @@
           "required": false
         }
       ],
-      "zip": "Coherent-R-D-v1.0.92.zip",
-      "size": 672386,
-      "sha256": "2b1b02ce12443b5e5d2fa23af8ff42efc5e118ea2f9529eccbd5fe2217dde10a",
-      "publishedUtc": "2026-12-13T06:14:53Z",
+      "zip": "Coherent-R-D-v1.0.93.zip",
+      "size": 682334,
+      "sha256": "b5051440cceef1a263ea75ee4b4362abc029b3ffb41066d5b3b8faaee4b95d34",
+      "publishedUtc": "2026-12-13T17:28:22Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -64,12 +64,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Coherent-R-D-v1.0.92",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.92/Coherent-R-D-v1.0.92.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.92/Coherent-R-D-v1.0.92.preview.jpg",
-      "publishedAt": "2026-12-13T06:14:56Z",
-      "latestDownloads": 10,
-      "downloads": 354,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Coherent-R-D-v1.0.93",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.93/Coherent-R-D-v1.0.93.preview.jpg",
+      "publishedAt": "2026-12-13T17:28:26Z",
+      "latestDownloads": 1,
+      "downloads": 355,
       "peakDownloads": 21
     },
     {
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.21/DW2R-Galaxy-View-v1.0.21.preview.jpg",
       "publishedAt": "2026-12-13T16:24:09Z",
-      "latestDownloads": 2,
-      "downloads": 251,
+      "latestDownloads": 4,
+      "downloads": 253,
       "peakDownloads": 24
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.preview.jpg",
       "publishedAt": "2026-12-13T16:29:04Z",
-      "latestDownloads": 1,
-      "downloads": 90,
+      "latestDownloads": 2,
+      "downloads": 91,
       "peakDownloads": 31
     },
     {
@@ -2148,8 +2148,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.48",
-      "tag": "War-Chest-v1.0.48",
+      "version": "1.0.49",
+      "tag": "War-Chest-v1.0.49",
       "author": "Mordachai",
       "shortDescription": "Protect your reserves. Control your spending. Keep the empire ready for anything. One treasury floor and one view of income and upkeep that every XL mod asks before it spends.",
       "workshopId": 3824731625,
@@ -2196,10 +2196,10 @@
           "required": false
         }
       ],
-      "zip": "War-Chest-v1.0.48.zip",
-      "size": 598601,
-      "sha256": "52741f25933f17502f00d1631bb9902a7d435302b95e847216f1bcd493cdd837",
-      "publishedUtc": "2026-12-13T06:12:43Z",
+      "zip": "War-Chest-v1.0.49.zip",
+      "size": 600491,
+      "sha256": "f15fb2b5846d8f310f89421e9dde725e6bbebb75bace9f23821c8420d1f2fd1c",
+      "publishedUtc": "2026-12-13T17:28:36Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -2207,12 +2207,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/War-Chest-v1.0.48",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.48/War-Chest-v1.0.48.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.48/War-Chest-v1.0.48.preview.jpg",
-      "publishedAt": "2026-12-13T06:12:46Z",
-      "latestDownloads": 9,
-      "downloads": 229,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/War-Chest-v1.0.49",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.49/War-Chest-v1.0.49.preview.jpg",
+      "publishedAt": "2026-12-13T17:28:40Z",
+      "latestDownloads": 1,
+      "downloads": 230,
       "peakDownloads": 23
     },
     {
@@ -2247,8 +2247,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.25/XL-v1.36.25.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.25/XL-v1.36.25.preview.jpg",
       "publishedAt": "2026-12-12T19:08:16Z",
-      "latestDownloads": 8,
-      "downloads": 118,
+      "latestDownloads": 9,
+      "downloads": 120,
       "peakDownloads": 23
     },
     {
