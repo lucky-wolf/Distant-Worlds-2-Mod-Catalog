@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T14:33:05Z",
+  "generated": "2026-12-14T15:30:13Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.22/DW2R-Galaxy-View-v1.0.22.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.22/DW2R-Galaxy-View-v1.0.22.preview.jpg",
       "publishedAt": "2026-12-14T05:00:01Z",
-      "latestDownloads": 9,
-      "downloads": 272,
+      "latestDownloads": 10,
+      "downloads": 273,
       "peakDownloads": 24
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.preview.jpg",
       "publishedAt": "2026-12-13T16:29:04Z",
-      "latestDownloads": 16,
-      "downloads": 106,
+      "latestDownloads": 17,
+      "downloads": 107,
       "peakDownloads": 32
     },
     {
@@ -1067,9 +1067,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.preview.jpg",
       "publishedAt": "2026-12-12T19:59:53Z",
-      "latestDownloads": 19,
-      "downloads": 227,
-      "peakDownloads": 19
+      "latestDownloads": 20,
+      "downloads": 228,
+      "peakDownloads": 20
     },
     {
       "schema": 1,
@@ -1716,8 +1716,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.35/Tactical-Savvy-v1.0.35.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.35/Tactical-Savvy-v1.0.35.preview.jpg",
       "publishedAt": "2026-12-13T00:32:51Z",
-      "latestDownloads": 16,
-      "downloads": 181,
+      "latestDownloads": 17,
+      "downloads": 182,
       "peakDownloads": 24
     },
     {
@@ -2248,8 +2248,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.50/War-Chest-v1.0.50.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.50/War-Chest-v1.0.50.preview.jpg",
       "publishedAt": "2026-12-14T06:35:38Z",
-      "latestDownloads": 5,
-      "downloads": 247,
+      "latestDownloads": 6,
+      "downloads": 248,
       "peakDownloads": 23
     },
     {
