@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T20:27:03Z",
+  "generated": "2026-12-14T21:27:17Z",
   "mods": [
     {
       "schema": 1,
@@ -128,8 +128,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.43/Diplomatic-Corps-v1.0.43.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.43/Diplomatic-Corps-v1.0.43.preview.jpg",
       "publishedAt": "2026-12-14T06:35:31Z",
-      "latestDownloads": 8,
-      "downloads": 229,
+      "latestDownloads": 9,
+      "downloads": 230,
       "peakDownloads": 16
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.preview.jpg",
       "publishedAt": "2026-12-13T16:29:04Z",
-      "latestDownloads": 18,
-      "downloads": 108,
+      "latestDownloads": 19,
+      "downloads": 109,
       "peakDownloads": 32
     },
     {
@@ -847,6 +847,41 @@
     },
     {
       "schema": 1,
+      "id": "DW2R-Ship-Textures-Shakturi",
+      "uid": "17773e95-9b5d-4de0-86d3-fe8c4e0281a1",
+      "name": "DW2R-Ship-Textures-Shakturi",
+      "kinds": [
+        "art"
+      ],
+      "version": "1.0.0",
+      "tag": "DW2R-Ship-Textures-Shakturi-v1.0.0",
+      "author": "salemonz",
+      "shortDescription": "",
+      "workshopId": 3856347564,
+      "minLauncherVersion": "",
+      "tags": [],
+      "dependencies": [],
+      "zip": "DW2R-Ship-Textures-Shakturi-v1.0.0.zip",
+      "size": 320663540,
+      "sha256": "d206397d407a4a96a0ca1dabd6b628636760982cc977048f0b89991f54ee28a7",
+      "publishedUtc": "2026-12-14T20:30:08Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "4fd83d820b62f292a39f8aedf4913000",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEF+8R5cKM/CSswV3qHnZqUUFMaAhY1o4DFIufCKXGYlxXcm9m6KZvfVYBnqmFrmFqxoZ5trRe580zkrd+XYmT8Q==",
+        "steamId": "76561197977624745"
+      },
+      "repo": "salemonz/DW2-Refreshed",
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Ship-Textures-Shakturi-v1.0.0",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Shakturi-v1.0.0/DW2R-Ship-Textures-Shakturi-v1.0.0.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Shakturi-v1.0.0/DW2R-Ship-Textures-Shakturi-v1.0.0.preview.jpg",
+      "publishedAt": "2026-12-14T20:30:33Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
+    },
+    {
+      "schema": 1,
       "id": "DW2R-Ship-Textures-Teekan",
       "uid": "3665cdda-3ada-4129-a48c-817df020169f",
       "name": "DW2R-Ship-Textures-Teekan",
@@ -1243,7 +1278,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.37/Independence-Day-v1.0.37.preview.jpg",
       "publishedAt": "2026-12-11T22:34:09Z",
       "latestDownloads": 16,
-      "downloads": 149,
+      "downloads": 150,
       "peakDownloads": 17
     },
     {
@@ -1526,8 +1561,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.78/Settings-Keeper-v1.0.78.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.78/Settings-Keeper-v1.0.78.preview.jpg",
       "publishedAt": "2026-12-14T06:35:24Z",
-      "latestDownloads": 9,
-      "downloads": 313,
+      "latestDownloads": 10,
+      "downloads": 314,
       "peakDownloads": 17
     },
     {
@@ -2173,8 +2208,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.71/Troop-Logistics-v1.0.71.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.71/Troop-Logistics-v1.0.71.preview.jpg",
       "publishedAt": "2026-12-13T06:15:17Z",
-      "latestDownloads": 20,
-      "downloads": 275,
+      "latestDownloads": 21,
+      "downloads": 276,
       "peakDownloads": 21
     },
     {
