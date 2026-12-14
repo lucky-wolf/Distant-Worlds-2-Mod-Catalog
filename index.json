@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-14T19:25:07Z",
+  "generated": "2026-12-14T20:27:03Z",
   "mods": [
     {
       "schema": 1,
@@ -1067,9 +1067,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.42/DW2R-Visual-Effects-v1.0.42.preview.jpg",
       "publishedAt": "2026-12-12T19:59:53Z",
-      "latestDownloads": 21,
-      "downloads": 229,
-      "peakDownloads": 21
+      "latestDownloads": 22,
+      "downloads": 230,
+      "peakDownloads": 22
     },
     {
       "schema": 1,
@@ -1243,7 +1243,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.37/Independence-Day-v1.0.37.preview.jpg",
       "publishedAt": "2026-12-11T22:34:09Z",
       "latestDownloads": 16,
-      "downloads": 150,
+      "downloads": 149,
       "peakDownloads": 17
     },
     {
