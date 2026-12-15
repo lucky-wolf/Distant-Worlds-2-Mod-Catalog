@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T10:38:11Z",
+  "generated": "2026-12-15T11:41:29Z",
   "mods": [
     {
       "schema": 1,
@@ -383,9 +383,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.preview.jpg",
       "publishedAt": "2026-11-30T21:28:13Z",
-      "latestDownloads": 36,
-      "downloads": 68,
-      "peakDownloads": 36
+      "latestDownloads": 37,
+      "downloads": 69,
+      "peakDownloads": 37
     },
     {
       "schema": 1,
@@ -876,9 +876,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Shakturi-v1.0.0/DW2R-Ship-Textures-Shakturi-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Shakturi-v1.0.0/DW2R-Ship-Textures-Shakturi-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-14T20:30:33Z",
-      "latestDownloads": 11,
-      "downloads": 11,
-      "peakDownloads": 11
+      "latestDownloads": 13,
+      "downloads": 13,
+      "peakDownloads": 13
     },
     {
       "schema": 1,
