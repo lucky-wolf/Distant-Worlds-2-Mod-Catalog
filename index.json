@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T04:31:51Z",
+  "generated": "2026-12-15T05:31:07Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.96/Coherent-R-D-v1.0.96.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.96/Coherent-R-D-v1.0.96.preview.jpg",
       "publishedAt": "2026-12-15T03:54:17Z",
-      "latestDownloads": 0,
-      "downloads": 388,
+      "latestDownloads": 2,
+      "downloads": 390,
       "peakDownloads": 21
     },
     {
@@ -128,8 +128,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.44/Diplomatic-Corps-v1.0.44.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.44/Diplomatic-Corps-v1.0.44.preview.jpg",
       "publishedAt": "2026-12-15T03:54:03Z",
-      "latestDownloads": 0,
-      "downloads": 234,
+      "latestDownloads": 1,
+      "downloads": 235,
       "peakDownloads": 16
     },
     {
@@ -219,8 +219,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.14/DW2-Mod-Launcher-v1.1.14.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.14/DW2-Mod-Launcher-v1.1.14.preview.png",
       "publishedAt": "2026-12-15T04:04:26Z",
-      "latestDownloads": 0,
-      "downloads": 110,
+      "latestDownloads": 1,
+      "downloads": 111,
       "peakDownloads": 13
     },
     {
@@ -1172,8 +1172,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.66/Freighter-Logistics-v1.0.66.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.66/Freighter-Logistics-v1.0.66.preview.png",
       "publishedAt": "2026-12-15T03:54:10Z",
-      "latestDownloads": 0,
-      "downloads": 254,
+      "latestDownloads": 1,
+      "downloads": 255,
       "peakDownloads": 23
     },
     {
@@ -1225,8 +1225,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.51/Galactic-Genesis-v1.0.51.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.51/Galactic-Genesis-v1.0.51.preview.jpg",
       "publishedAt": "2026-12-15T03:53:56Z",
-      "latestDownloads": 0,
-      "downloads": 187,
+      "latestDownloads": 1,
+      "downloads": 188,
       "peakDownloads": 20
     },
     {
@@ -1573,8 +1573,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.103",
-      "tag": "Ship-Logistics-v1.0.103",
+      "version": "1.0.104",
+      "tag": "Ship-Logistics-v1.0.104",
       "author": "Mordachai",
       "shortDescription": "A whole gamut of changes to make fleets and ships behave more intelligently",
       "workshopId": 3815304122,
@@ -1634,10 +1634,10 @@
           "required": false
         }
       ],
-      "zip": "Ship-Logistics-v1.0.103.zip",
-      "size": 1077685,
-      "sha256": "cb64c3a3ecaa2227719698dec089d36d2b6eeb6a41b39df0daca338b9cd69c71",
-      "publishedUtc": "2026-12-15T03:54:27Z",
+      "zip": "Ship-Logistics-v1.0.104.zip",
+      "size": 1078737,
+      "sha256": "c7b18bc91a99ae00ee375ec379b7e832aafc70a648e4e5895dcf44fff6a3a78f",
+      "publishedUtc": "2026-12-15T05:21:34Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1645,11 +1645,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.103",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.103/Ship-Logistics-v1.0.103.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.103/Ship-Logistics-v1.0.103.preview.png",
-      "publishedAt": "2026-12-15T03:54:31Z",
-      "latestDownloads": 1,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.104",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.104/Ship-Logistics-v1.0.104.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.104/Ship-Logistics-v1.0.104.preview.png",
+      "publishedAt": "2026-12-15T05:21:39Z",
+      "latestDownloads": 0,
       "downloads": 383,
       "peakDownloads": 17
     },
@@ -1987,8 +1987,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Japanese-v1.0.43/Translation-Pack-Japanese-v1.0.43.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Japanese-v1.0.43/Translation-Pack-Japanese-v1.0.43.preview.jpg",
       "publishedAt": "2026-12-15T04:00:13Z",
-      "latestDownloads": 0,
-      "downloads": 43,
+      "latestDownloads": 1,
+      "downloads": 44,
       "peakDownloads": 4
     },
     {
@@ -2126,8 +2126,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Russian-v1.0.43/Translation-Pack-Russian-v1.0.43.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Russian-v1.0.43/Translation-Pack-Russian-v1.0.43.preview.jpg",
       "publishedAt": "2026-12-15T04:00:21Z",
-      "latestDownloads": 0,
-      "downloads": 61,
+      "latestDownloads": 1,
+      "downloads": 62,
       "peakDownloads": 6
     },
     {
@@ -2138,8 +2138,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.73",
-      "tag": "Troop-Logistics-v1.0.73",
+      "version": "1.0.74",
+      "tag": "Troop-Logistics-v1.0.74",
       "author": "Mordachai",
       "shortDescription": "Troops stay where they are needed: garrisons that scale with population and stay put, idle transports that stop hoarding troops, and reserves staged near your invasion fleets.",
       "workshopId": 3821203666,
@@ -2193,10 +2193,10 @@
           "required": false
         }
       ],
-      "zip": "Troop-Logistics-v1.0.73.zip",
-      "size": 759295,
-      "sha256": "b8907fce43e66e5bc3d47350cc51fcb6004f9e3bee30789a74f11cc71bb41378",
-      "publishedUtc": "2026-12-15T03:54:20Z",
+      "zip": "Troop-Logistics-v1.0.74.zip",
+      "size": 759428,
+      "sha256": "a2c9c04962e6b9184d2a306660875725473bf3d1b20ba3b30d59ee4dddbac559",
+      "publishedUtc": "2026-12-15T05:06:30Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -2204,12 +2204,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Troop-Logistics-v1.0.73",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.73/Troop-Logistics-v1.0.73.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.73/Troop-Logistics-v1.0.73.preview.jpg",
-      "publishedAt": "2026-12-15T03:54:24Z",
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Troop-Logistics-v1.0.74",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.74/Troop-Logistics-v1.0.74.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.74/Troop-Logistics-v1.0.74.preview.jpg",
+      "publishedAt": "2026-12-15T05:06:34Z",
       "latestDownloads": 1,
-      "downloads": 286,
+      "downloads": 287,
       "peakDownloads": 21
     },
     {
