@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T20:24:49Z",
+  "generated": "2026-12-16T21:26:01Z",
   "mods": [
     {
       "schema": 1,
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.preview.jpg",
       "publishedAt": "2026-12-16T20:12:42Z",
-      "latestDownloads": 0,
-      "downloads": 228,
+      "latestDownloads": 3,
+      "downloads": 231,
       "peakDownloads": 37
     },
     {
@@ -1102,8 +1102,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
-      "latestDownloads": 11,
-      "downloads": 262,
+      "latestDownloads": 12,
+      "downloads": 263,
       "peakDownloads": 27
     },
     {
@@ -1796,8 +1796,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.preview.jpg",
       "publishedAt": "2026-12-16T00:05:37Z",
-      "latestDownloads": 18,
-      "downloads": 209,
+      "latestDownloads": 19,
+      "downloads": 210,
       "peakDownloads": 26
     },
     {
