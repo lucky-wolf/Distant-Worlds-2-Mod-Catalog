@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-15T23:27:41Z",
+  "generated": "2026-12-16T00:43:03Z",
   "mods": [
     {
       "schema": 1,
@@ -10,8 +10,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.97",
-      "tag": "Coherent-R-D-v1.0.97",
+      "version": "1.0.98",
+      "tag": "Coherent-R-D-v1.0.98",
       "author": "Mordachai",
       "shortDescription": "Makes the component families in empire policies work the way they read. Adds the families to XL's armor, shields, engines, hyperdrives and reactors, lets an empire that prefers a family still use a clearly better component outside it, and fixes the game's hyperdrive efficiency score. Load it after DW2-XL.",
       "workshopId": 3819331138,
@@ -53,10 +53,10 @@
           "required": false
         }
       ],
-      "zip": "Coherent-R-D-v1.0.97.zip",
-      "size": 690640,
-      "sha256": "7bfebf758d3049bc05d44dd585f69913516b56644b34c1418a352fc74a7b9714",
-      "publishedUtc": "2026-12-15T19:31:32Z",
+      "zip": "Coherent-R-D-v1.0.98.zip",
+      "size": 691675,
+      "sha256": "6265346bf9242ae95e7c9333518dbbc29d4f7b480e5761193b4bb5185348e5bb",
+      "publishedUtc": "2026-12-16T00:06:10Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -64,11 +64,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Coherent-R-D-v1.0.97",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.97/Coherent-R-D-v1.0.97.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.97/Coherent-R-D-v1.0.97.preview.jpg",
-      "publishedAt": "2026-12-15T19:31:36Z",
-      "latestDownloads": 9,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Coherent-R-D-v1.0.98",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.98/Coherent-R-D-v1.0.98.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.98/Coherent-R-D-v1.0.98.preview.jpg",
+      "publishedAt": "2026-12-16T00:06:14Z",
+      "latestDownloads": 0,
       "downloads": 417,
       "peakDownloads": 21
     },
@@ -81,8 +81,8 @@
         "code",
         "xml"
       ],
-      "version": "1.0.45",
-      "tag": "Diplomatic-Corps-v1.0.45",
+      "version": "1.0.46",
+      "tag": "Diplomatic-Corps-v1.0.46",
       "author": "Mordachai",
       "shortDescription": "Diplomacy you control: you decide which treaties each kind of relationship may have, racial and government ceilings limit who becomes an ally, and the AI picks its friends with discipline.",
       "workshopId": 3829180757,
@@ -113,10 +113,10 @@
           "required": false
         }
       ],
-      "zip": "Diplomatic-Corps-v1.0.45.zip",
-      "size": 503688,
-      "sha256": "53e2408ea9f30456f78c5b869a6a96f9cf207eaab2862ab9ec9a4b83246e0e83",
-      "publishedUtc": "2026-12-15T16:03:47Z",
+      "zip": "Diplomatic-Corps-v1.0.46.zip",
+      "size": 504690,
+      "sha256": "0e3d508ee03e07b8b8aa2c8ea7c6b85e3e83bb65d8a33ad71bc2bef04d0684a3",
+      "publishedUtc": "2026-12-16T00:05:41Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -124,11 +124,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Diplomatic-Corps-v1.0.45",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.45/Diplomatic-Corps-v1.0.45.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.45/Diplomatic-Corps-v1.0.45.preview.jpg",
-      "publishedAt": "2026-12-15T16:03:51Z",
-      "latestDownloads": 9,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Diplomatic-Corps-v1.0.46",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.46/Diplomatic-Corps-v1.0.46.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.46/Diplomatic-Corps-v1.0.46.preview.jpg",
+      "publishedAt": "2026-12-16T00:05:45Z",
+      "latestDownloads": 0,
       "downloads": 255,
       "peakDownloads": 16
     },
@@ -1114,8 +1114,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.67",
-      "tag": "Freighter-Logistics-v1.0.67",
+      "version": "1.0.68",
+      "tag": "Freighter-Logistics-v1.0.68",
       "author": "Mordachai",
       "shortDescription": "Some runtime tweaks to freighter logistics to make them work a bit better",
       "workshopId": 3813818446,
@@ -1157,10 +1157,10 @@
           "required": false
         }
       ],
-      "zip": "Freighter-Logistics-v1.0.67.zip",
-      "size": 752140,
-      "sha256": "5d7b82e077e67d7cf752f5ea76ca70ca5a9fd3b6910eea2ef4196db8d60365e2",
-      "publishedUtc": "2026-12-15T19:31:20Z",
+      "zip": "Freighter-Logistics-v1.0.68.zip",
+      "size": 752289,
+      "sha256": "ca063d731da4a05de09dfcff2d94b36c446f18102c07d5d4e50b76b3d58f858c",
+      "publishedUtc": "2026-12-16T00:06:03Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1168,11 +1168,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Freighter-Logistics-v1.0.67",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.67/Freighter-Logistics-v1.0.67.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.67/Freighter-Logistics-v1.0.67.preview.png",
-      "publishedAt": "2026-12-15T19:31:24Z",
-      "latestDownloads": 9,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Freighter-Logistics-v1.0.68",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.68/Freighter-Logistics-v1.0.68.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.68/Freighter-Logistics-v1.0.68.preview.png",
+      "publishedAt": "2026-12-16T00:06:07Z",
+      "latestDownloads": 0,
       "downloads": 278,
       "peakDownloads": 23
     },
@@ -1340,14 +1340,15 @@
       "kinds": [
         "code"
       ],
-      "version": "2.0.0",
-      "tag": "Pax-Imperfecta-v2.0.0",
+      "version": "3.0.0",
+      "tag": "Pax-Imperfecta-v3.0.0",
       "author": "Mordachai",
       "shortDescription": "Empires that pull ahead face steeper costs and more internal friction: it pays for its size and distance, and additional species generates real internal friction.",
       "workshopId": 3854425745,
       "minLauncherVersion": "1.1.0",
       "tags": [
-        "balance"
+        "balance",
+        "difficulty"
       ],
       "dependencies": [
         {
@@ -1387,10 +1388,10 @@
           "required": false
         }
       ],
-      "zip": "Pax-Imperfecta-v2.0.0.zip",
-      "size": 597819,
-      "sha256": "c9cad627877d43500ba01beeab8b3d1ab3827f311f5245c8c9b85fb0669398ee",
-      "publishedUtc": "2026-12-12T05:17:13Z",
+      "zip": "Pax-Imperfecta-v3.0.0.zip",
+      "size": 601216,
+      "sha256": "5212ac4086cabc8f5ff2e38f91699a03a74b93aaa4fbc2bf15daa3fb74104038",
+      "publishedUtc": "2026-12-16T00:05:48Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1398,11 +1399,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Pax-Imperfecta-v2.0.0",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v2.0.0/Pax-Imperfecta-v2.0.0.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v2.0.0/Pax-Imperfecta-v2.0.0.preview.jpg",
-      "publishedAt": "2026-12-12T05:17:17Z",
-      "latestDownloads": 12,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Pax-Imperfecta-v3.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v3.0.0/Pax-Imperfecta-v3.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v3.0.0/Pax-Imperfecta-v3.0.0.preview.jpg",
+      "publishedAt": "2026-12-16T00:05:52Z",
+      "latestDownloads": 0,
       "downloads": 15,
       "peakDownloads": 12
     },
@@ -1617,8 +1618,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.106",
-      "tag": "Ship-Logistics-v1.0.106",
+      "version": "1.0.107",
+      "tag": "Ship-Logistics-v1.0.107",
       "author": "Mordachai",
       "shortDescription": "A whole gamut of changes to make fleets and ships behave more intelligently",
       "workshopId": 3815304122,
@@ -1678,10 +1679,10 @@
           "required": false
         }
       ],
-      "zip": "Ship-Logistics-v1.0.106.zip",
-      "size": 1079902,
-      "sha256": "f36353ce4fdc5d58a9da819bfda9cfc925e922333112dc7f534c43feeee871eb",
-      "publishedUtc": "2026-12-15T19:31:47Z",
+      "zip": "Ship-Logistics-v1.0.107.zip",
+      "size": 1080700,
+      "sha256": "f4a33691ca90b0fcf0044736050545b64cbb2b0c6c19d564952dadb3016a62f9",
+      "publishedUtc": "2026-12-16T00:06:25Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1689,11 +1690,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.106",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.106/Ship-Logistics-v1.0.106.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.106/Ship-Logistics-v1.0.106.preview.png",
-      "publishedAt": "2026-12-15T19:31:51Z",
-      "latestDownloads": 9,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.107",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.107/Ship-Logistics-v1.0.107.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.107/Ship-Logistics-v1.0.107.preview.png",
+      "publishedAt": "2026-12-16T00:06:29Z",
+      "latestDownloads": 0,
       "downloads": 413,
       "peakDownloads": 17
     },
@@ -1761,8 +1762,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.35",
-      "tag": "Tactical-Savvy-v1.0.35",
+      "version": "1.0.36",
+      "tag": "Tactical-Savvy-v1.0.36",
       "author": "Mordachai",
       "shortDescription": "Makes ships fight more sensibly. Ships hold fire until the target is well inside weapon range instead of firing from the edge of range, and fighters and bombers fight from closer still.",
       "workshopId": 3819256882,
@@ -1780,10 +1781,10 @@
           "required": false
         }
       ],
-      "zip": "Tactical-Savvy-v1.0.35.zip",
-      "size": 335360,
-      "sha256": "190c16f33c165b0c9aa1998a9f242e6c6fbdd9734aa4e1ad2dabf47470efdb5e",
-      "publishedUtc": "2026-12-13T00:32:47Z",
+      "zip": "Tactical-Savvy-v1.0.36.zip",
+      "size": 337922,
+      "sha256": "e219778831faa92eb47246fda9685c2bf3b9a37625ab1613aba1c47d8c55155d",
+      "publishedUtc": "2026-12-16T00:05:33Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1791,12 +1792,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Tactical-Savvy-v1.0.35",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.35/Tactical-Savvy-v1.0.35.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.35/Tactical-Savvy-v1.0.35.preview.jpg",
-      "publishedAt": "2026-12-13T00:32:51Z",
-      "latestDownloads": 24,
-      "downloads": 189,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Tactical-Savvy-v1.0.36",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.preview.jpg",
+      "publishedAt": "2026-12-16T00:05:37Z",
+      "latestDownloads": 1,
+      "downloads": 190,
       "peakDownloads": 24
     },
     {
@@ -2194,8 +2195,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.76",
-      "tag": "Troop-Logistics-v1.0.76",
+      "version": "1.0.77",
+      "tag": "Troop-Logistics-v1.0.77",
       "author": "Mordachai",
       "shortDescription": "Troops stay where they are needed: garrisons that scale with population and stay put, idle transports that stop hoarding troops, and reserves staged near your invasion fleets.",
       "workshopId": 3821203666,
@@ -2249,10 +2250,10 @@
           "required": false
         }
       ],
-      "zip": "Troop-Logistics-v1.0.76.zip",
-      "size": 759792,
-      "sha256": "99a16556e5037841843db46d3b991774094ac01e4a91801d6be101b53cf26d60",
-      "publishedUtc": "2026-12-15T19:31:39Z",
+      "zip": "Troop-Logistics-v1.0.77.zip",
+      "size": 761742,
+      "sha256": "ff67315ed938275485d6891813ff5984f7e45c5deaea3052a0dc8d78068520d1",
+      "publishedUtc": "2026-12-16T00:06:17Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -2260,12 +2261,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Troop-Logistics-v1.0.76",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.76/Troop-Logistics-v1.0.76.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.76/Troop-Logistics-v1.0.76.preview.jpg",
-      "publishedAt": "2026-12-15T19:31:43Z",
-      "latestDownloads": 8,
-      "downloads": 314,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Troop-Logistics-v1.0.77",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.77/Troop-Logistics-v1.0.77.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.77/Troop-Logistics-v1.0.77.preview.jpg",
+      "publishedAt": "2026-12-16T00:06:22Z",
+      "latestDownloads": 1,
+      "downloads": 315,
       "peakDownloads": 22
     },
     {
@@ -2276,8 +2277,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.53",
-      "tag": "War-Chest-v1.0.53",
+      "version": "1.0.54",
+      "tag": "War-Chest-v1.0.54",
       "author": "Mordachai",
       "shortDescription": "Protect your reserves. Control your spending. Keep the empire ready for anything. One treasury floor and one view of income and upkeep that every XL mod asks before it spends.",
       "workshopId": 3824731625,
@@ -2324,10 +2325,10 @@
           "required": false
         }
       ],
-      "zip": "War-Chest-v1.0.53.zip",
-      "size": 602734,
-      "sha256": "cdc56c56bdc3a835a6e5b3ad2134517bbc136e08402e0521d8a6171860a8474a",
-      "publishedUtc": "2026-12-15T19:31:13Z",
+      "zip": "War-Chest-v1.0.54.zip",
+      "size": 605069,
+      "sha256": "c5c5a0db0b7d282d6b293eed3bc58e0486cd4c4bc03005578749e8fa233f5004",
+      "publishedUtc": "2026-12-16T00:05:55Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -2335,12 +2336,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/War-Chest-v1.0.53",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.53/War-Chest-v1.0.53.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.53/War-Chest-v1.0.53.preview.jpg",
-      "publishedAt": "2026-12-15T19:31:17Z",
-      "latestDownloads": 8,
-      "downloads": 282,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/War-Chest-v1.0.54",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.54/War-Chest-v1.0.54.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.54/War-Chest-v1.0.54.preview.jpg",
+      "publishedAt": "2026-12-16T00:06:00Z",
+      "latestDownloads": 1,
+      "downloads": 283,
       "peakDownloads": 23
     },
     {
