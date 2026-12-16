@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T15:42:40Z",
+  "generated": "2026-12-16T16:32:53Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.23/DW2R-Galaxy-View-v1.0.23.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.23/DW2R-Galaxy-View-v1.0.23.preview.jpg",
       "publishedAt": "2026-12-15T22:59:08Z",
-      "latestDownloads": 8,
-      "downloads": 297,
+      "latestDownloads": 10,
+      "downloads": 299,
       "peakDownloads": 25
     },
     {
@@ -418,9 +418,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v0.9.8/DW2R-Orbital-Traffic-v0.9.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v0.9.8/DW2R-Orbital-Traffic-v0.9.8.preview.jpg",
       "publishedAt": "2026-11-30T21:14:44Z",
-      "latestDownloads": 43,
-      "downloads": 84,
-      "peakDownloads": 43
+      "latestDownloads": 44,
+      "downloads": 85,
+      "peakDownloads": 44
     },
     {
       "schema": 1,
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.0/DW2R-Planets-And-Stars-v1.12.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.0/DW2R-Planets-And-Stars-v1.12.0.preview.jpg",
       "publishedAt": "2026-12-15T22:29:17Z",
-      "latestDownloads": 11,
-      "downloads": 221,
+      "latestDownloads": 13,
+      "downloads": 223,
       "peakDownloads": 37
     },
     {
@@ -491,9 +491,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.preview.jpg",
       "publishedAt": "2026-11-30T21:18:50Z",
-      "latestDownloads": 50,
-      "downloads": 84,
-      "peakDownloads": 50
+      "latestDownloads": 51,
+      "downloads": 85,
+      "peakDownloads": 51
     },
     {
       "schema": 1,
@@ -1079,18 +1079,18 @@
         "code",
         "art"
       ],
-      "version": "1.0.43",
-      "tag": "DW2R-Visual-Effects-v1.0.43",
+      "version": "1.0.45",
+      "tag": "DW2R-Visual-Effects-v1.0.45",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3835033391,
       "minLauncherVersion": "",
       "tags": [],
       "dependencies": [],
-      "zip": "DW2R-Visual-Effects-v1.0.43.zip",
-      "size": 23373358,
-      "sha256": "aa57ecf1beecfbed599f3cabf54932aad83a8a2c320636dbea826751d3381e01",
-      "publishedUtc": "2026-12-16T05:09:45Z",
+      "zip": "DW2R-Visual-Effects-v1.0.45.zip",
+      "size": 23392022,
+      "sha256": "bddf2512021042b18d275093efbd4320d02ea1926da363e097b60b4912f3097d",
+      "publishedUtc": "2026-12-16T16:20:01Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -1098,12 +1098,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.43",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.43/DW2R-Visual-Effects-v1.0.43.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.43/DW2R-Visual-Effects-v1.0.43.preview.jpg",
-      "publishedAt": "2026-12-16T05:09:51Z",
-      "latestDownloads": 11,
-      "downloads": 246,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
+      "publishedAt": "2026-12-16T16:20:07Z",
+      "latestDownloads": 0,
+      "downloads": 251,
       "peakDownloads": 27
     },
     {
@@ -1796,8 +1796,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.36/Tactical-Savvy-v1.0.36.preview.jpg",
       "publishedAt": "2026-12-16T00:05:37Z",
-      "latestDownloads": 12,
-      "downloads": 203,
+      "latestDownloads": 13,
+      "downloads": 204,
       "peakDownloads": 26
     },
     {
@@ -2265,8 +2265,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.77/Troop-Logistics-v1.0.77.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.77/Troop-Logistics-v1.0.77.preview.jpg",
       "publishedAt": "2026-12-16T00:06:22Z",
-      "latestDownloads": 13,
-      "downloads": 332,
+      "latestDownloads": 14,
+      "downloads": 333,
       "peakDownloads": 24
     },
     {
