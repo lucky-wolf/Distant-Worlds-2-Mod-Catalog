@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T06:33:24Z",
+  "generated": "2026-12-16T07:24:22Z",
   "mods": [
     {
       "schema": 1,
@@ -491,9 +491,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.preview.jpg",
       "publishedAt": "2026-11-30T21:18:50Z",
-      "latestDownloads": 47,
-      "downloads": 81,
-      "peakDownloads": 47
+      "latestDownloads": 48,
+      "downloads": 82,
+      "peakDownloads": 48
     },
     {
       "schema": 1,
