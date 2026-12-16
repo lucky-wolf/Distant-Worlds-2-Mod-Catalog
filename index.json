@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T21:26:01Z",
+  "generated": "2026-12-16T22:25:45Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.99/Coherent-R-D-v1.0.99.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.99/Coherent-R-D-v1.0.99.preview.jpg",
       "publishedAt": "2026-12-16T17:23:28Z",
-      "latestDownloads": 7,
-      "downloads": 444,
+      "latestDownloads": 8,
+      "downloads": 445,
       "peakDownloads": 21
     },
     {
@@ -81,8 +81,8 @@
         "code",
         "xml"
       ],
-      "version": "1.0.46",
-      "tag": "Diplomatic-Corps-v1.0.46",
+      "version": "1.0.45",
+      "tag": "Diplomatic-Corps-v1.0.45",
       "author": "Mordachai",
       "shortDescription": "Diplomacy you control: you decide which treaties each kind of relationship may have, racial and government ceilings limit who becomes an ally, and the AI picks its friends with discipline.",
       "workshopId": 3829180757,
@@ -113,10 +113,10 @@
           "required": false
         }
       ],
-      "zip": "Diplomatic-Corps-v1.0.46.zip",
-      "size": 504690,
-      "sha256": "0e3d508ee03e07b8b8aa2c8ea7c6b85e3e83bb65d8a33ad71bc2bef04d0684a3",
-      "publishedUtc": "2026-12-16T00:05:41Z",
+      "zip": "Diplomatic-Corps-v1.0.45.zip",
+      "size": 503688,
+      "sha256": "53e2408ea9f30456f78c5b869a6a96f9cf207eaab2862ab9ec9a4b83246e0e83",
+      "publishedUtc": "2026-12-15T16:03:47Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -124,12 +124,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Diplomatic-Corps-v1.0.46",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.46/Diplomatic-Corps-v1.0.46.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.46/Diplomatic-Corps-v1.0.46.preview.jpg",
-      "publishedAt": "2026-12-16T00:05:45Z",
-      "latestDownloads": 15,
-      "downloads": 273,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Diplomatic-Corps-v1.0.45",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.45/Diplomatic-Corps-v1.0.45.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.45/Diplomatic-Corps-v1.0.45.preview.jpg",
+      "publishedAt": "2026-12-15T16:03:51Z",
+      "latestDownloads": 10,
+      "downloads": 258,
       "peakDownloads": 16
     },
     {
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.preview.jpg",
       "publishedAt": "2026-12-16T20:12:42Z",
-      "latestDownloads": 3,
-      "downloads": 231,
+      "latestDownloads": 4,
+      "downloads": 232,
       "peakDownloads": 37
     },
     {
@@ -1694,8 +1694,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.109/Ship-Logistics-v1.0.109.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.109/Ship-Logistics-v1.0.109.preview.png",
       "publishedAt": "2026-12-16T17:24:14Z",
-      "latestDownloads": 7,
-      "downloads": 441,
+      "latestDownloads": 8,
+      "downloads": 442,
       "peakDownloads": 17
     },
     {
@@ -2265,8 +2265,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.78/Troop-Logistics-v1.0.78.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.78/Troop-Logistics-v1.0.78.preview.jpg",
       "publishedAt": "2026-12-16T17:23:53Z",
-      "latestDownloads": 9,
-      "downloads": 345,
+      "latestDownloads": 11,
+      "downloads": 347,
       "peakDownloads": 24
     },
     {
