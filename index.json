@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T18:25:56Z",
+  "generated": "2026-12-16T19:25:04Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.99/Coherent-R-D-v1.0.99.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.99/Coherent-R-D-v1.0.99.preview.jpg",
       "publishedAt": "2026-12-16T17:23:28Z",
-      "latestDownloads": 1,
-      "downloads": 438,
+      "latestDownloads": 4,
+      "downloads": 441,
       "peakDownloads": 21
     },
     {
@@ -491,9 +491,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.preview.jpg",
       "publishedAt": "2026-11-30T21:18:50Z",
-      "latestDownloads": 51,
-      "downloads": 85,
-      "peakDownloads": 51
+      "latestDownloads": 52,
+      "downloads": 86,
+      "peakDownloads": 52
     },
     {
       "schema": 1,
@@ -1102,8 +1102,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
-      "latestDownloads": 7,
-      "downloads": 258,
+      "latestDownloads": 8,
+      "downloads": 259,
       "peakDownloads": 27
     },
     {
@@ -1694,8 +1694,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.109/Ship-Logistics-v1.0.109.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.109/Ship-Logistics-v1.0.109.preview.png",
       "publishedAt": "2026-12-16T17:24:14Z",
-      "latestDownloads": 1,
-      "downloads": 435,
+      "latestDownloads": 4,
+      "downloads": 438,
       "peakDownloads": 17
     },
     {
@@ -2265,8 +2265,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.78/Troop-Logistics-v1.0.78.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.78/Troop-Logistics-v1.0.78.preview.jpg",
       "publishedAt": "2026-12-16T17:23:53Z",
-      "latestDownloads": 1,
-      "downloads": 337,
+      "latestDownloads": 4,
+      "downloads": 340,
       "peakDownloads": 24
     },
     {
