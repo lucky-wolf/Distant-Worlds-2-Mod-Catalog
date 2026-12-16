@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-16T02:26:05Z",
+  "generated": "2026-12-16T03:25:09Z",
   "mods": [
     {
       "schema": 1,
@@ -1340,8 +1340,8 @@
       "kinds": [
         "code"
       ],
-      "version": "3.0.0",
-      "tag": "Pax-Imperfecta-v3.0.0",
+      "version": "4.0.0",
+      "tag": "Pax-Imperfecta-v4.0.0",
       "author": "Mordachai",
       "shortDescription": "Empires that pull ahead face steeper costs and more internal friction: it pays for its size and distance, and additional species generates real internal friction.",
       "workshopId": 3854425745,
@@ -1388,10 +1388,10 @@
           "required": false
         }
       ],
-      "zip": "Pax-Imperfecta-v3.0.0.zip",
-      "size": 601216,
-      "sha256": "5212ac4086cabc8f5ff2e38f91699a03a74b93aaa4fbc2bf15daa3fb74104038",
-      "publishedUtc": "2026-12-16T00:05:48Z",
+      "zip": "Pax-Imperfecta-v4.0.0.zip",
+      "size": 601240,
+      "sha256": "86a3d1c4e3098152e246ceb2b928af7eb5962ca31771565eeb3a2f06a60b0304",
+      "publishedUtc": "2026-12-16T03:18:36Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1399,11 +1399,11 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Pax-Imperfecta-v3.0.0",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v3.0.0/Pax-Imperfecta-v3.0.0.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v3.0.0/Pax-Imperfecta-v3.0.0.preview.jpg",
-      "publishedAt": "2026-12-16T00:05:52Z",
-      "latestDownloads": 1,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Pax-Imperfecta-v4.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v4.0.0/Pax-Imperfecta-v4.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v4.0.0/Pax-Imperfecta-v4.0.0.preview.jpg",
+      "publishedAt": "2026-12-16T03:18:41Z",
+      "latestDownloads": 0,
       "downloads": 16,
       "peakDownloads": 12
     },
@@ -1618,8 +1618,8 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.107",
-      "tag": "Ship-Logistics-v1.0.107",
+      "version": "1.0.108",
+      "tag": "Ship-Logistics-v1.0.108",
       "author": "Mordachai",
       "shortDescription": "A whole gamut of changes to make fleets and ships behave more intelligently",
       "workshopId": 3815304122,
@@ -1679,10 +1679,10 @@
           "required": false
         }
       ],
-      "zip": "Ship-Logistics-v1.0.107.zip",
-      "size": 1080700,
-      "sha256": "f4a33691ca90b0fcf0044736050545b64cbb2b0c6c19d564952dadb3016a62f9",
-      "publishedUtc": "2026-12-16T00:06:25Z",
+      "zip": "Ship-Logistics-v1.0.108.zip",
+      "size": 1080728,
+      "sha256": "bfdb26f201cca5fad0cda4bf511ea02ccf3f98c9ffab096373f3a5012190ec25",
+      "publishedUtc": "2026-12-16T03:06:04Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1690,12 +1690,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.107",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.107/Ship-Logistics-v1.0.107.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.107/Ship-Logistics-v1.0.107.preview.png",
-      "publishedAt": "2026-12-16T00:06:29Z",
-      "latestDownloads": 2,
-      "downloads": 415,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Ship-Logistics-v1.0.108",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.108/Ship-Logistics-v1.0.108.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.108/Ship-Logistics-v1.0.108.preview.png",
+      "publishedAt": "2026-12-16T03:06:08Z",
+      "latestDownloads": 1,
+      "downloads": 416,
       "peakDownloads": 17
     },
     {
