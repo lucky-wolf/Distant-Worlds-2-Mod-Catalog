@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T21:25:43Z",
+  "generated": "2026-12-17T22:23:50Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.101/Coherent-R-D-v1.0.101.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.101/Coherent-R-D-v1.0.101.preview.jpg",
       "publishedAt": "2026-12-17T20:54:18Z",
-      "latestDownloads": 0,
-      "downloads": 465,
+      "latestDownloads": 1,
+      "downloads": 466,
       "peakDownloads": 21
     },
     {
@@ -128,8 +128,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.48/Diplomatic-Corps-v1.0.48.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.48/Diplomatic-Corps-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-17T20:53:39Z",
-      "latestDownloads": 0,
-      "downloads": 286,
+      "latestDownloads": 1,
+      "downloads": 287,
       "peakDownloads": 17
     },
     {
@@ -219,8 +219,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.preview.png",
       "publishedAt": "2026-12-17T20:55:23Z",
-      "latestDownloads": 0,
-      "downloads": 140,
+      "latestDownloads": 3,
+      "downloads": 144,
       "peakDownloads": 13
     },
     {
@@ -1172,8 +1172,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.70/Freighter-Logistics-v1.0.70.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.70/Freighter-Logistics-v1.0.70.preview.png",
       "publishedAt": "2026-12-17T20:54:08Z",
-      "latestDownloads": 0,
-      "downloads": 311,
+      "latestDownloads": 1,
+      "downloads": 312,
       "peakDownloads": 23
     },
     {
