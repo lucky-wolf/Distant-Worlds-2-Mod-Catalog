@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-17T14:26:02Z",
+  "generated": "2026-12-17T15:24:26Z",
   "mods": [
     {
       "schema": 1,
@@ -1185,8 +1185,8 @@
         "code",
         "art"
       ],
-      "version": "1.0.52",
-      "tag": "Galactic-Genesis-v1.0.52",
+      "version": "1.0.53",
+      "tag": "Galactic-Genesis-v1.0.53",
       "author": "Mordachai",
       "shortDescription": "Rebalances nebulas so that they don't completely destroy logistics and ship range",
       "workshopId": 3813813248,
@@ -1210,10 +1210,10 @@
           "required": false
         }
       ],
-      "zip": "Galactic-Genesis-v1.0.52.zip",
-      "size": 2507528,
-      "sha256": "b671e9ed079791d6f8d6f6041b74a9934cbd7ecc59a5bcda5fc9d35b874920fd",
-      "publishedUtc": "2026-12-17T05:36:33Z",
+      "zip": "Galactic-Genesis-v1.0.53.zip",
+      "size": 2508035,
+      "sha256": "e2232ae8338187859582908aab5ae4c157c736d00b0c41d22b7f19f41bb12ac4",
+      "publishedUtc": "2026-12-17T15:11:19Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -1221,12 +1221,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Galactic-Genesis-v1.0.52",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.52/Galactic-Genesis-v1.0.52.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.52/Galactic-Genesis-v1.0.52.preview.jpg",
-      "publishedAt": "2026-12-17T05:36:38Z",
-      "latestDownloads": 8,
-      "downloads": 213,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Galactic-Genesis-v1.0.53",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.53/Galactic-Genesis-v1.0.53.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.53/Galactic-Genesis-v1.0.53.preview.jpg",
+      "publishedAt": "2026-12-17T15:11:24Z",
+      "latestDownloads": 0,
+      "downloads": 214,
       "peakDownloads": 20
     },
     {
@@ -1796,8 +1796,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.37/Tactical-Savvy-v1.0.37.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.37/Tactical-Savvy-v1.0.37.preview.jpg",
       "publishedAt": "2026-12-17T05:36:58Z",
-      "latestDownloads": 13,
-      "downloads": 225,
+      "latestDownloads": 14,
+      "downloads": 226,
       "peakDownloads": 26
     },
     {
