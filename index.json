@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T14:25:12Z",
+  "generated": "2026-12-18T15:24:02Z",
   "mods": [
     {
       "schema": 1,
@@ -219,9 +219,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.preview.png",
       "publishedAt": "2026-12-17T20:55:23Z",
-      "latestDownloads": 13,
-      "downloads": 154,
-      "peakDownloads": 13
+      "latestDownloads": 14,
+      "downloads": 155,
+      "peakDownloads": 14
     },
     {
       "schema": 1,
@@ -268,8 +268,8 @@
         "code",
         "art"
       ],
-      "version": "1.0.23",
-      "tag": "DW2R-Galaxy-View-v1.0.23",
+      "version": "1.0.24",
+      "tag": "DW2R-Galaxy-View-v1.0.24",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3840104109,
@@ -289,10 +289,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Galaxy-View-v1.0.23.zip",
-      "size": 3433251,
-      "sha256": "2239bd50f23e21618c0eee86f590eda215b0427d83bf4d9cf17fecfc45b58977",
-      "publishedUtc": "2026-12-15T22:59:04Z",
+      "zip": "DW2R-Galaxy-View-v1.0.24.zip",
+      "size": 3433668,
+      "sha256": "bc6911835d2f3d6d4cde79bd96ccec9ceeef738f245711347852ceb973c614dc",
+      "publishedUtc": "2026-12-18T15:05:46Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -300,12 +300,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.23",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.23/DW2R-Galaxy-View-v1.0.23.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.23/DW2R-Galaxy-View-v1.0.23.preview.jpg",
-      "publishedAt": "2026-12-15T22:59:08Z",
-      "latestDownloads": 29,
-      "downloads": 318,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.24",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
+      "publishedAt": "2026-12-18T15:05:50Z",
+      "latestDownloads": 1,
+      "downloads": 319,
       "peakDownloads": 29
     },
     {
@@ -1447,8 +1447,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.preview.png",
       "publishedAt": "2026-12-17T20:53:19Z",
-      "latestDownloads": 12,
-      "downloads": 212,
+      "latestDownloads": 13,
+      "downloads": 213,
       "peakDownloads": 29
     },
     {
