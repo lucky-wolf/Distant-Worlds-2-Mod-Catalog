@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T21:32:37Z",
+  "generated": "2026-12-18T22:26:07Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
       "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 9,
-      "downloads": 327,
+      "latestDownloads": 11,
+      "downloads": 329,
       "peakDownloads": 29
     },
     {
@@ -736,8 +736,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.preview.jpg",
       "publishedAt": "2026-12-13T02:04:10Z",
-      "latestDownloads": 22,
-      "downloads": 100,
+      "latestDownloads": 23,
+      "downloads": 101,
       "peakDownloads": 24
     },
     {
@@ -1103,8 +1103,8 @@
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
       "latestDownloads": 26,
-      "downloads": 279,
-      "peakDownloads": 27
+      "downloads": 252,
+      "peakDownloads": 26
     },
     {
       "schema": 1,
@@ -1173,7 +1173,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.preview.png",
       "publishedAt": "2026-12-18T02:52:37Z",
       "latestDownloads": 18,
-      "downloads": 321,
+      "downloads": 337,
       "peakDownloads": 23
     },
     {
@@ -1695,7 +1695,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.preview.png",
       "publishedAt": "2026-12-18T02:53:15Z",
       "latestDownloads": 18,
-      "downloads": 484,
+      "downloads": 478,
       "peakDownloads": 18
     },
     {
@@ -2039,7 +2039,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Japanese-v1.0.48/Translation-Pack-Japanese-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-18T03:07:26Z",
       "latestDownloads": 1,
-      "downloads": 48,
+      "downloads": 49,
       "peakDownloads": 4
     },
     {
@@ -2184,7 +2184,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Russian-v1.0.48/Translation-Pack-Russian-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-18T03:07:33Z",
       "latestDownloads": 2,
-      "downloads": 57,
+      "downloads": 70,
       "peakDownloads": 6
     },
     {
@@ -2377,7 +2377,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.preview.jpg",
       "publishedAt": "2026-12-17T18:00:34Z",
       "latestDownloads": 3,
-      "downloads": 109,
+      "downloads": 124,
       "peakDownloads": 23
     },
     {
