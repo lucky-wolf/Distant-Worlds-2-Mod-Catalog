@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T15:24:02Z",
+  "generated": "2026-12-18T16:24:37Z",
   "mods": [
     {
       "schema": 1,
@@ -196,18 +196,18 @@
       "kinds": [
         "empty"
       ],
-      "version": "1.1.19",
-      "tag": "DW2-Mod-Launcher-v1.1.19",
+      "version": "1.1.20",
+      "tag": "DW2-Mod-Launcher-v1.1.20",
       "author": "Mordachai",
       "shortDescription": "A community-oriented mod launcher for **Distant Worlds 2**",
       "workshopId": 3814179549,
       "minLauncherVersion": "",
       "tags": [],
       "dependencies": [],
-      "zip": "DW2-Mod-Launcher-v1.1.19.zip",
-      "size": 273061,
-      "sha256": "c1820325def8d38ac1f7170c516046ae080611ae74ea4d77d380099f717bb583",
-      "publishedUtc": "2026-12-17T20:55:18Z",
+      "zip": "DW2-Mod-Launcher-v1.1.20.zip",
+      "size": 273404,
+      "sha256": "7c3c65b06d6248e86d920f61971bb31bc6c0ba6f0a39d06ed3bbe14395c6be9b",
+      "publishedUtc": "2026-12-18T15:57:02Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "75a562e150c2e0478eb79de10e50ff3b",
@@ -215,12 +215,12 @@
         "steamId": "76561197986586484"
       },
       "repo": "lucky-wolf/Distant-Worlds-2-Mods",
-      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/DW2-Mod-Launcher-v1.1.19",
-      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.zip",
-      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.19/DW2-Mod-Launcher-v1.1.19.preview.png",
-      "publishedAt": "2026-12-17T20:55:23Z",
-      "latestDownloads": 14,
-      "downloads": 155,
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/DW2-Mod-Launcher-v1.1.20",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.preview.png",
+      "publishedAt": "2026-12-18T15:57:06Z",
+      "latestDownloads": 1,
+      "downloads": 156,
       "peakDownloads": 14
     },
     {
@@ -1225,8 +1225,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.preview.jpg",
       "publishedAt": "2026-12-17T18:02:39Z",
-      "latestDownloads": 16,
-      "downloads": 237,
+      "latestDownloads": 17,
+      "downloads": 238,
       "peakDownloads": 20
     },
     {
@@ -1796,8 +1796,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.preview.jpg",
       "publishedAt": "2026-12-17T18:03:01Z",
-      "latestDownloads": 19,
-      "downloads": 249,
+      "latestDownloads": 20,
+      "downloads": 250,
       "peakDownloads": 26
     },
     {
