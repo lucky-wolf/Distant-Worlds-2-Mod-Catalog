@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-18T22:26:07Z",
+  "generated": "2026-12-18T23:27:20Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
       "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 11,
-      "downloads": 329,
+      "latestDownloads": 13,
+      "downloads": 331,
       "peakDownloads": 29
     },
     {
@@ -1103,8 +1103,8 @@
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
       "latestDownloads": 26,
-      "downloads": 252,
-      "peakDownloads": 26
+      "downloads": 279,
+      "peakDownloads": 27
     },
     {
       "schema": 1,
@@ -1511,7 +1511,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Responsive-Difficulty-v1.0.13/Responsive-Difficulty-v1.0.13.preview.jpg",
       "publishedAt": "2026-12-17T18:03:16Z",
       "latestDownloads": 10,
-      "downloads": 94,
+      "downloads": 86,
       "peakDownloads": 16
     },
     {
@@ -1694,9 +1694,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.preview.png",
       "publishedAt": "2026-12-18T02:53:15Z",
-      "latestDownloads": 18,
-      "downloads": 478,
-      "peakDownloads": 18
+      "latestDownloads": 19,
+      "downloads": 485,
+      "peakDownloads": 19
     },
     {
       "schema": 1,
@@ -2377,7 +2377,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.preview.jpg",
       "publishedAt": "2026-12-17T18:00:34Z",
       "latestDownloads": 3,
-      "downloads": 124,
+      "downloads": 109,
       "peakDownloads": 23
     },
     {
