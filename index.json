@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T21:25:57Z",
+  "generated": "2026-12-19T23:24:20Z",
   "mods": [
     {
       "schema": 1,
@@ -736,9 +736,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.preview.jpg",
       "publishedAt": "2026-12-13T02:04:10Z",
-      "latestDownloads": 25,
-      "downloads": 103,
-      "peakDownloads": 25
+      "latestDownloads": 26,
+      "downloads": 104,
+      "peakDownloads": 26
     },
     {
       "schema": 1,
