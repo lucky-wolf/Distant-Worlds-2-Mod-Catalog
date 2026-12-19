@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-19T01:30:29Z",
+  "generated": "2026-12-19T02:27:32Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
       "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 13,
-      "downloads": 332,
+      "latestDownloads": 14,
+      "downloads": 333,
       "peakDownloads": 30
     },
     {
@@ -842,7 +842,7 @@
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Quameno-v1.0.2/DW2R-Ship-Textures-Quameno-v1.0.2.preview.jpg",
       "publishedAt": "2026-12-12T17:43:39Z",
       "latestDownloads": 18,
-      "downloads": 30,
+      "downloads": 40,
       "peakDownloads": 18
     },
     {
@@ -1173,7 +1173,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.preview.png",
       "publishedAt": "2026-12-18T02:52:37Z",
       "latestDownloads": 18,
-      "downloads": 336,
+      "downloads": 337,
       "peakDownloads": 23
     },
     {
@@ -1802,6 +1802,51 @@
     },
     {
       "schema": 1,
+      "id": "Translation-Core-French",
+      "uid": "a3878f83-40d4-42c4-ad96-d1440ebc6271",
+      "name": "Translation Core - French",
+      "kinds": [
+        "xml",
+        "translation"
+      ],
+      "version": "1.0.0",
+      "tag": "Translation-Core-French-v1.0.0",
+      "author": "Mordachai",
+      "shortDescription": "French Translation of DW2",
+      "workshopId": 3858581827,
+      "minLauncherVersion": "1.1.0",
+      "tags": [
+        "translation"
+      ],
+      "dependencies": [
+        {
+          "mod": "DW2 Mod Launcher",
+          "uid": "bd9cda6d-432e-4c46-aa02-bd63c7310670",
+          "workshopId": 3814179549,
+          "required": false
+        }
+      ],
+      "zip": "Translation-Core-French-v1.0.0.zip",
+      "size": 1016651,
+      "sha256": "aa1009428c236798b05895ac9829da7ae1e2e67f7d8936451485f98c5cdc4ab6",
+      "publishedUtc": "2026-12-19T01:41:16Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "75a562e150c2e0478eb79de10e50ff3b",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETPmgEiJVl2tQX4gX30t+jRNylQTmX0zwjWVQCiWGlggcMwL2/V7xCqJxMmG/SbDhz0JzhMdX+1leOrMya950lQ==",
+        "steamId": "76561197986586484"
+      },
+      "repo": "lucky-wolf/Distant-Worlds-2-Mods",
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Translation-Core-French-v1.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Core-French-v1.0.0/Translation-Core-French-v1.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Core-French-v1.0.0/Translation-Core-French-v1.0.0.preview.jpg",
+      "publishedAt": "2026-12-19T01:41:21Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
+    },
+    {
+      "schema": 1,
       "id": "Translation-Core-Japanese",
       "uid": "ce9dd128-0e12-4df2-8eb7-fcf20b773b29",
       "name": "Translation Core - Japanese",
@@ -1890,6 +1935,159 @@
       "latestDownloads": 1,
       "downloads": 14,
       "peakDownloads": 4
+    },
+    {
+      "schema": 1,
+      "id": "Translation-Pack-French",
+      "uid": "0704bbe4-0ad6-4383-894b-5368c325c525",
+      "name": "Translation Pack - French",
+      "kinds": [
+        "xml",
+        "translation"
+      ],
+      "version": "1.0.0",
+      "tag": "Translation-Pack-French-v1.0.0",
+      "author": "Mordachai",
+      "shortDescription": "Translation Pack for Mordchai's Mods",
+      "workshopId": 3858582497,
+      "minLauncherVersion": "1.1.0",
+      "tags": [
+        "translation"
+      ],
+      "dependencies": [
+        {
+          "mod": "XL Translation: French",
+          "uid": "dad3a818-3b77-4384-97ae-07dcaecd0d07",
+          "workshopId": 3858582243,
+          "required": false
+        },
+        {
+          "mod": "Translation Core: French",
+          "uid": "a3878f83-40d4-42c4-ad96-d1440ebc6271",
+          "workshopId": 3858581827,
+          "required": false
+        },
+        {
+          "mod": "Coherent R&D",
+          "uid": "08c1df95-d7a7-4c31-b18a-d137af33a94d",
+          "workshopId": 3819331138,
+          "required": false
+        },
+        {
+          "mod": "Diplomatic Corps",
+          "uid": "66d85e25-649a-4e47-8c2b-a5fbd09745cf",
+          "workshopId": 3829180757,
+          "required": false
+        },
+        {
+          "mod": "DLC Compatibility for XL",
+          "uid": "fd40d4f6-41ab-4a0a-970e-252dff29b87a",
+          "workshopId": 3821056424,
+          "required": false
+        },
+        {
+          "mod": "Freighter Logistics",
+          "uid": "257adff2-40aa-4f3c-b933-7848dc440844",
+          "workshopId": 3813818446,
+          "required": false
+        },
+        {
+          "mod": "Galactic Genesis",
+          "uid": "6997b494-9b19-41a3-b040-85db280cf1cb",
+          "workshopId": 3813813248,
+          "required": false
+        },
+        {
+          "mod": "Independence Day",
+          "uid": "78eece2b-a30a-47d3-8abb-ef99e1b65cb0",
+          "workshopId": 3819330508,
+          "required": false
+        },
+        {
+          "mod": "Music Box",
+          "uid": "64b6311c-d0c9-4c2e-a3ea-9bc230cabf03",
+          "workshopId": 3828075248,
+          "required": false
+        },
+        {
+          "mod": "Positronic Matrix",
+          "uid": "370f8d29-137b-4e55-a32a-f2c29b633a38",
+          "workshopId": 3833406787,
+          "required": false
+        },
+        {
+          "mod": "Responsive Difficulty",
+          "uid": "011cc74d-82cc-400a-a89e-65cd69308b80",
+          "workshopId": 3846362946,
+          "required": false
+        },
+        {
+          "mod": "Save Vault",
+          "uid": "7a11a4a8-4d2f-4c3b-ba00-a6fe81d93ef0",
+          "workshopId": 3856819002,
+          "required": false
+        },
+        {
+          "mod": "Settings Keeper",
+          "uid": "4fa286c6-fc0c-4ca7-ab57-77c1ba4c17a1",
+          "workshopId": 3824847512,
+          "required": false
+        },
+        {
+          "mod": "Ship Logistics",
+          "uid": "63b6fe73-433e-4238-9412-79cdfd91c017",
+          "workshopId": 3815304122,
+          "required": false
+        },
+        {
+          "mod": "Spies Have Limits",
+          "uid": "6132eff0-8b96-4b1b-906a-ebfd85d81667",
+          "workshopId": 3816199671,
+          "required": false
+        },
+        {
+          "mod": "Tactical Savvy",
+          "uid": "ef929b29-5f38-4f0c-8fcf-60f8b20811e7",
+          "workshopId": 3819256882,
+          "required": false
+        },
+        {
+          "mod": "Troop Logistics",
+          "uid": "4468052e-630d-4ff2-92b4-2af233d18cfe",
+          "workshopId": 3821203666,
+          "required": false
+        },
+        {
+          "mod": "War Chest",
+          "uid": "e4740235-3e41-436a-9b4e-b404d19b3d6f",
+          "workshopId": 3824731625,
+          "required": false
+        },
+        {
+          "mod": "DW2 Mod Launcher",
+          "uid": "bd9cda6d-432e-4c46-aa02-bd63c7310670",
+          "workshopId": 3814179549,
+          "required": false
+        }
+      ],
+      "zip": "Translation-Pack-French-v1.0.0.zip",
+      "size": 633814,
+      "sha256": "239d2d4f096c2a153ddda9807aa21bf76db4231b8d405709e43c16009bc71d9d",
+      "publishedUtc": "2026-12-19T01:43:16Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "75a562e150c2e0478eb79de10e50ff3b",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETPmgEiJVl2tQX4gX30t+jRNylQTmX0zwjWVQCiWGlggcMwL2/V7xCqJxMmG/SbDhz0JzhMdX+1leOrMya950lQ==",
+        "steamId": "76561197986586484"
+      },
+      "repo": "lucky-wolf/Distant-Worlds-2-Mods",
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/Translation-Pack-French-v1.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-French-v1.0.0/Translation-Pack-French-v1.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-French-v1.0.0/Translation-Pack-French-v1.0.0.preview.jpg",
+      "publishedAt": "2026-12-19T01:43:20Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
     },
     {
       "schema": 1,
@@ -2039,7 +2237,7 @@
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Japanese-v1.0.48/Translation-Pack-Japanese-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-18T03:07:26Z",
       "latestDownloads": 1,
-      "downloads": 48,
+      "downloads": 49,
       "peakDownloads": 4
     },
     {
@@ -2435,6 +2633,122 @@
       "latestDownloads": 2,
       "downloads": 21,
       "peakDownloads": 9
+    },
+    {
+      "schema": 1,
+      "id": "XL-Translation-French",
+      "uid": "dad3a818-3b77-4384-97ae-07dcaecd0d07",
+      "name": "XL Translation - French",
+      "kinds": [
+        "xml",
+        "translation"
+      ],
+      "version": "1.0.0",
+      "tag": "XL-Translation-French-v1.0.0",
+      "author": "Mordachai",
+      "shortDescription": "Translation of XL's own text",
+      "workshopId": 3858582243,
+      "minLauncherVersion": "1.1.0",
+      "tags": [
+        "translation",
+        "xl"
+      ],
+      "dependencies": [
+        {
+          "mod": "Translation Core: French",
+          "uid": "a3878f83-40d4-42c4-ad96-d1440ebc6271",
+          "workshopId": 3858581827,
+          "required": false
+        },
+        {
+          "mod": "XL",
+          "uid": "363fba16-301d-41d4-979e-3432c10cbd59",
+          "workshopId": 2916197192,
+          "required": true
+        },
+        {
+          "mod": "DW2 Mod Launcher",
+          "uid": "bd9cda6d-432e-4c46-aa02-bd63c7310670",
+          "workshopId": 3814179549,
+          "required": false
+        }
+      ],
+      "zip": "XL-Translation-French-v1.0.0.zip",
+      "size": 1543243,
+      "sha256": "fe676f1ebe390d2c3fb86f2d0110cd0610971617faf4779aaa2fc370d4bd3bbc",
+      "publishedUtc": "2026-12-19T01:42:34Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "75a562e150c2e0478eb79de10e50ff3b",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETPmgEiJVl2tQX4gX30t+jRNylQTmX0zwjWVQCiWGlggcMwL2/V7xCqJxMmG/SbDhz0JzhMdX+1leOrMya950lQ==",
+        "steamId": "76561197986586484"
+      },
+      "repo": "lucky-wolf/Distant-Worlds-2-Mods",
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/XL-Translation-French-v1.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.preview.png",
+      "publishedAt": "2026-12-19T01:42:39Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
+    },
+    {
+      "schema": 1,
+      "id": "XL-Translation-German",
+      "uid": "17b5da80-599e-4a7a-ae5c-ec632963ee3e",
+      "name": "XL Translation - German",
+      "kinds": [
+        "xml",
+        "translation"
+      ],
+      "version": "1.0.0",
+      "tag": "XL-Translation-German-v1.0.0",
+      "author": "Mordachai",
+      "shortDescription": "Translation of XL's own text",
+      "workshopId": 3858584954,
+      "minLauncherVersion": "1.1.0",
+      "tags": [
+        "translation",
+        "xl"
+      ],
+      "dependencies": [
+        {
+          "mod": "Deutsch-Community-Mod for DW2 MOD LAUNCHER",
+          "uid": "6f044672-6921-49c1-a8d2-ed0f4c78e2b2",
+          "workshopId": 3841910271,
+          "required": false
+        },
+        {
+          "mod": "XL",
+          "uid": "363fba16-301d-41d4-979e-3432c10cbd59",
+          "workshopId": 2916197192,
+          "required": true
+        },
+        {
+          "mod": "DW2 Mod Launcher",
+          "uid": "bd9cda6d-432e-4c46-aa02-bd63c7310670",
+          "workshopId": 3814179549,
+          "required": false
+        }
+      ],
+      "zip": "XL-Translation-German-v1.0.0.zip",
+      "size": 1576012,
+      "sha256": "242286df53075901202165391a6d11a85b714d008e65b08f6a783cf1ed8c5560",
+      "publishedUtc": "2026-12-19T01:50:06Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "75a562e150c2e0478eb79de10e50ff3b",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAETPmgEiJVl2tQX4gX30t+jRNylQTmX0zwjWVQCiWGlggcMwL2/V7xCqJxMmG/SbDhz0JzhMdX+1leOrMya950lQ==",
+        "steamId": "76561197986586484"
+      },
+      "repo": "lucky-wolf/Distant-Worlds-2-Mods",
+      "releaseUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/tag/XL-Translation-German-v1.0.0",
+      "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-German-v1.0.0/XL-Translation-German-v1.0.0.zip",
+      "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-German-v1.0.0/XL-Translation-German-v1.0.0.preview.png",
+      "publishedAt": "2026-12-19T01:50:10Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
     },
     {
       "schema": 1,
