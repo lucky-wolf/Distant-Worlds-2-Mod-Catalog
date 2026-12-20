@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T19:25:48Z",
+  "generated": "2026-12-20T20:27:13Z",
   "mods": [
     {
       "schema": 1,
@@ -304,9 +304,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
       "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 43,
-      "downloads": 369,
-      "peakDownloads": 43
+      "latestDownloads": 44,
+      "downloads": 370,
+      "peakDownloads": 44
     },
     {
       "schema": 1,
@@ -1102,9 +1102,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
-      "latestDownloads": 43,
-      "downloads": 297,
-      "peakDownloads": 43
+      "latestDownloads": 44,
+      "downloads": 298,
+      "peakDownloads": 44
     },
     {
       "schema": 1,
