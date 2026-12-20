@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T17:26:59Z",
+  "generated": "2026-12-20T18:26:21Z",
   "mods": [
     {
       "schema": 1,
@@ -68,8 +68,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.101/Coherent-R-D-v1.0.101.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Coherent-R-D-v1.0.101/Coherent-R-D-v1.0.101.preview.jpg",
       "publishedAt": "2026-12-17T20:54:18Z",
-      "latestDownloads": 20,
-      "downloads": 487,
+      "latestDownloads": 21,
+      "downloads": 488,
       "peakDownloads": 21
     },
     {
@@ -128,9 +128,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.49/Diplomatic-Corps-v1.0.49.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.49/Diplomatic-Corps-v1.0.49.preview.jpg",
       "publishedAt": "2026-12-18T02:51:59Z",
-      "latestDownloads": 21,
-      "downloads": 315,
-      "peakDownloads": 21
+      "latestDownloads": 23,
+      "downloads": 317,
+      "peakDownloads": 23
     },
     {
       "schema": 1,
@@ -184,8 +184,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DLC-Compatibility-for-XL-v1.0.27/DLC-Compatibility-for-XL-v1.0.27.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DLC-Compatibility-for-XL-v1.0.27/DLC-Compatibility-for-XL-v1.0.27.preview.jpg",
       "publishedAt": "2026-12-17T18:02:32Z",
-      "latestDownloads": 14,
-      "downloads": 150,
+      "latestDownloads": 15,
+      "downloads": 151,
       "peakDownloads": 16
     },
     {
@@ -304,9 +304,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
       "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 38,
-      "downloads": 364,
-      "peakDownloads": 38
+      "latestDownloads": 42,
+      "downloads": 368,
+      "peakDownloads": 42
     },
     {
       "schema": 1,
@@ -383,9 +383,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.preview.jpg",
       "publishedAt": "2026-11-30T21:28:13Z",
-      "latestDownloads": 60,
-      "downloads": 93,
-      "peakDownloads": 60
+      "latestDownloads": 61,
+      "downloads": 94,
+      "peakDownloads": 61
     },
     {
       "schema": 1,
@@ -454,9 +454,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.preview.jpg",
       "publishedAt": "2026-12-16T20:12:42Z",
-      "latestDownloads": 42,
-      "downloads": 272,
-      "peakDownloads": 42
+      "latestDownloads": 45,
+      "downloads": 275,
+      "peakDownloads": 45
     },
     {
       "schema": 1,
@@ -1102,9 +1102,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
       "publishedAt": "2026-12-16T16:20:07Z",
-      "latestDownloads": 41,
-      "downloads": 295,
-      "peakDownloads": 41
+      "latestDownloads": 42,
+      "downloads": 296,
+      "peakDownloads": 42
     },
     {
       "schema": 1,
@@ -1172,9 +1172,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.preview.png",
       "publishedAt": "2026-12-18T02:52:37Z",
-      "latestDownloads": 25,
-      "downloads": 344,
-      "peakDownloads": 25
+      "latestDownloads": 27,
+      "downloads": 346,
+      "peakDownloads": 27
     },
     {
       "schema": 1,
@@ -1225,9 +1225,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.preview.jpg",
       "publishedAt": "2026-12-17T18:02:39Z",
-      "latestDownloads": 21,
-      "downloads": 242,
-      "peakDownloads": 21
+      "latestDownloads": 22,
+      "downloads": 243,
+      "peakDownloads": 22
     },
     {
       "schema": 1,
@@ -1277,8 +1277,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.preview.jpg",
       "publishedAt": "2026-12-17T18:02:47Z",
-      "latestDownloads": 15,
-      "downloads": 176,
+      "latestDownloads": 16,
+      "downloads": 177,
       "peakDownloads": 18
     },
     {
@@ -1403,8 +1403,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v6.0.0/Pax-Imperfecta-v6.0.0.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Pax-Imperfecta-v6.0.0/Pax-Imperfecta-v6.0.0.preview.jpg",
       "publishedAt": "2026-12-17T20:53:49Z",
-      "latestDownloads": 5,
-      "downloads": 37,
+      "latestDownloads": 6,
+      "downloads": 38,
       "peakDownloads": 12
     },
     {
@@ -1447,8 +1447,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.preview.png",
       "publishedAt": "2026-12-17T20:53:19Z",
-      "latestDownloads": 20,
-      "downloads": 220,
+      "latestDownloads": 21,
+      "downloads": 221,
       "peakDownloads": 29
     },
     {
@@ -1510,8 +1510,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Responsive-Difficulty-v1.0.13/Responsive-Difficulty-v1.0.13.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Responsive-Difficulty-v1.0.13/Responsive-Difficulty-v1.0.13.preview.jpg",
       "publishedAt": "2026-12-17T18:03:16Z",
-      "latestDownloads": 13,
-      "downloads": 97,
+      "latestDownloads": 14,
+      "downloads": 98,
       "peakDownloads": 16
     },
     {
@@ -1606,8 +1606,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.83/Settings-Keeper-v1.0.83.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.83/Settings-Keeper-v1.0.83.preview.jpg",
       "publishedAt": "2026-12-17T20:53:30Z",
-      "latestDownloads": 17,
-      "downloads": 388,
+      "latestDownloads": 18,
+      "downloads": 389,
       "peakDownloads": 18
     },
     {
@@ -1694,9 +1694,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.preview.png",
       "publishedAt": "2026-12-18T02:53:15Z",
-      "latestDownloads": 26,
-      "downloads": 492,
-      "peakDownloads": 26
+      "latestDownloads": 28,
+      "downloads": 494,
+      "peakDownloads": 28
     },
     {
       "schema": 1,
@@ -1750,8 +1750,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Spies-Have-Limits-v1.0.35/Spies-Have-Limits-v1.0.35.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Spies-Have-Limits-v1.0.35/Spies-Have-Limits-v1.0.35.preview.png",
       "publishedAt": "2026-12-18T03:18:12Z",
-      "latestDownloads": 13,
-      "downloads": 184,
+      "latestDownloads": 15,
+      "downloads": 186,
       "peakDownloads": 17
     },
     {
@@ -1796,9 +1796,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.preview.jpg",
       "publishedAt": "2026-12-17T18:03:01Z",
-      "latestDownloads": 27,
-      "downloads": 257,
-      "peakDownloads": 27
+      "latestDownloads": 28,
+      "downloads": 258,
+      "peakDownloads": 28
     },
     {
       "schema": 1,
@@ -2463,9 +2463,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.preview.jpg",
       "publishedAt": "2026-12-18T03:06:51Z",
-      "latestDownloads": 27,
-      "downloads": 404,
-      "peakDownloads": 27
+      "latestDownloads": 29,
+      "downloads": 406,
+      "peakDownloads": 29
     },
     {
       "schema": 1,
@@ -2538,9 +2538,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.57/War-Chest-v1.0.57.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.57/War-Chest-v1.0.57.preview.jpg",
       "publishedAt": "2026-12-18T02:52:20Z",
-      "latestDownloads": 27,
-      "downloads": 369,
-      "peakDownloads": 27
+      "latestDownloads": 29,
+      "downloads": 371,
+      "peakDownloads": 29
     },
     {
       "schema": 1,
