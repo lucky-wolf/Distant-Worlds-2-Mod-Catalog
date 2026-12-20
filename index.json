@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T00:41:54Z",
+  "generated": "2026-12-20T06:32:09Z",
   "mods": [
     {
       "schema": 1,
@@ -184,8 +184,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DLC-Compatibility-for-XL-v1.0.27/DLC-Compatibility-for-XL-v1.0.27.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DLC-Compatibility-for-XL-v1.0.27/DLC-Compatibility-for-XL-v1.0.27.preview.jpg",
       "publishedAt": "2026-12-17T18:02:32Z",
-      "latestDownloads": 13,
-      "downloads": 149,
+      "latestDownloads": 14,
+      "downloads": 150,
       "peakDownloads": 16
     },
     {
@@ -2574,8 +2574,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.preview.jpg",
       "publishedAt": "2026-12-17T18:00:34Z",
-      "latestDownloads": 7,
-      "downloads": 128,
+      "latestDownloads": 8,
+      "downloads": 129,
       "peakDownloads": 23
     },
     {
@@ -2688,9 +2688,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.preview.png",
       "publishedAt": "2026-12-19T01:42:39Z",
-      "latestDownloads": 3,
-      "downloads": 3,
-      "peakDownloads": 3
+      "latestDownloads": 4,
+      "downloads": 4,
+      "peakDownloads": 4
     },
     {
       "schema": 1,
