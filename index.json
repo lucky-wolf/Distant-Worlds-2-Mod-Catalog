@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-20T22:25:49Z",
+  "generated": "2026-12-20T23:24:44Z",
   "mods": [
     {
       "schema": 1,
@@ -225,6 +225,42 @@
     },
     {
       "schema": 1,
+      "id": "DW2R-Comms",
+      "uid": "0ec3620f-c5c9-4324-9b94-b000938c1967",
+      "name": "DW2R-Comms",
+      "kinds": [
+        "code",
+        "art"
+      ],
+      "version": "0.6.1",
+      "tag": "DW2R-Comms-v0.6.1",
+      "author": "salemonz",
+      "shortDescription": "",
+      "workshopId": 3860066890,
+      "minLauncherVersion": "",
+      "tags": [],
+      "dependencies": [],
+      "zip": "DW2R-Comms-v0.6.1.zip",
+      "size": 1239427,
+      "sha256": "30a355f498c2cf52bfe0d679d7f587edf56d209422da97befee8c6a27f475e66",
+      "publishedUtc": "2026-12-20T23:21:38Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "4fd83d820b62f292a39f8aedf4913000",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEF+8R5cKM/CSswV3qHnZqUUFMaAhY1o4DFIufCKXGYlxXcm9m6KZvfVYBnqmFrmFqxoZ5trRe580zkrd+XYmT8Q==",
+        "steamId": "76561197977624745"
+      },
+      "repo": "salemonz/DW2-Refreshed",
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Comms-v0.6.1",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.1/DW2R-Comms-v0.6.1.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.1/DW2R-Comms-v0.6.1.preview.jpg",
+      "publishedAt": "2026-12-20T23:21:42Z",
+      "latestDownloads": 0,
+      "downloads": 0,
+      "peakDownloads": 0
+    },
+    {
+      "schema": 1,
       "id": "DW2R-Flags",
       "uid": "85839a80-b5b8-4a3d-a766-6ea0dce5a1a7",
       "name": "DW2R-Flags",
@@ -268,8 +304,8 @@
         "code",
         "art"
       ],
-      "version": "1.0.24",
-      "tag": "DW2R-Galaxy-View-v1.0.24",
+      "version": "1.0.25",
+      "tag": "DW2R-Galaxy-View-v1.0.25",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3840104109,
@@ -289,10 +325,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Galaxy-View-v1.0.24.zip",
-      "size": 3433668,
-      "sha256": "bc6911835d2f3d6d4cde79bd96ccec9ceeef738f245711347852ceb973c614dc",
-      "publishedUtc": "2026-12-18T15:05:46Z",
+      "zip": "DW2R-Galaxy-View-v1.0.25.zip",
+      "size": 3441569,
+      "sha256": "223bdba05630b1cd1c9928a858650093089ee18eeb33460501df6fbdbf3a9207",
+      "publishedUtc": "2026-12-20T23:14:48Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -300,11 +336,11 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.24",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.24/DW2R-Galaxy-View-v1.0.24.preview.jpg",
-      "publishedAt": "2026-12-18T15:05:50Z",
-      "latestDownloads": 44,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.25",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.preview.jpg",
+      "publishedAt": "2026-12-20T23:14:52Z",
+      "latestDownloads": 0,
       "downloads": 370,
       "peakDownloads": 44
     },
@@ -1079,18 +1115,18 @@
         "code",
         "art"
       ],
-      "version": "1.0.45",
-      "tag": "DW2R-Visual-Effects-v1.0.45",
+      "version": "1.0.46",
+      "tag": "DW2R-Visual-Effects-v1.0.46",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3835033391,
       "minLauncherVersion": "",
       "tags": [],
       "dependencies": [],
-      "zip": "DW2R-Visual-Effects-v1.0.45.zip",
-      "size": 23392022,
-      "sha256": "bddf2512021042b18d275093efbd4320d02ea1926da363e097b60b4912f3097d",
-      "publishedUtc": "2026-12-16T16:20:01Z",
+      "zip": "DW2R-Visual-Effects-v1.0.46.zip",
+      "size": 23392165,
+      "sha256": "6c9b631615ce6e2f2c482a85962bd14a447546dadd19cc5387aeccf2eeca376c",
+      "publishedUtc": "2026-12-20T23:09:25Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -1098,11 +1134,11 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.45",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.45/DW2R-Visual-Effects-v1.0.45.preview.jpg",
-      "publishedAt": "2026-12-16T16:20:07Z",
-      "latestDownloads": 45,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.46",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.preview.jpg",
+      "publishedAt": "2026-12-20T23:09:31Z",
+      "latestDownloads": 0,
       "downloads": 299,
       "peakDownloads": 45
     },
@@ -2463,9 +2499,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.preview.jpg",
       "publishedAt": "2026-12-18T03:06:51Z",
-      "latestDownloads": 29,
-      "downloads": 406,
-      "peakDownloads": 29
+      "latestDownloads": 30,
+      "downloads": 407,
+      "peakDownloads": 30
     },
     {
       "schema": 1,
