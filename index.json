@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T07:27:35Z",
+  "generated": "2026-12-21T08:32:41Z",
   "mods": [
     {
       "schema": 1,
@@ -255,9 +255,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.2/DW2R-Comms-v0.6.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.2/DW2R-Comms-v0.6.2.preview.jpg",
       "publishedAt": "2026-12-21T04:30:40Z",
-      "latestDownloads": 1,
-      "downloads": 7,
-      "peakDownloads": 4
+      "latestDownloads": 5,
+      "downloads": 11,
+      "peakDownloads": 5
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.preview.jpg",
       "publishedAt": "2026-12-20T23:14:52Z",
-      "latestDownloads": 14,
-      "downloads": 385,
+      "latestDownloads": 17,
+      "downloads": 388,
       "peakDownloads": 44
     },
     {
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-21T05:33:06Z",
-      "latestDownloads": 3,
-      "downloads": 109,
+      "latestDownloads": 7,
+      "downloads": 113,
       "peakDownloads": 65
     },
     {
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.preview.jpg",
       "publishedAt": "2026-12-20T23:09:31Z",
-      "latestDownloads": 13,
-      "downloads": 313,
+      "latestDownloads": 15,
+      "downloads": 315,
       "peakDownloads": 45
     },
     {
