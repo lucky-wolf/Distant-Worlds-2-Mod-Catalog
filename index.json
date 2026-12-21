@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T01:28:27Z",
+  "generated": "2026-12-21T02:29:32Z",
   "mods": [
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.preview.jpg",
       "publishedAt": "2026-12-20T23:14:52Z",
-      "latestDownloads": 6,
-      "downloads": 376,
+      "latestDownloads": 7,
+      "downloads": 377,
       "peakDownloads": 44
     },
     {
@@ -454,9 +454,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v0.9.8/DW2R-Orbital-Traffic-v0.9.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v0.9.8/DW2R-Orbital-Traffic-v0.9.8.preview.jpg",
       "publishedAt": "2026-11-30T21:14:44Z",
-      "latestDownloads": 64,
-      "downloads": 105,
-      "peakDownloads": 64
+      "latestDownloads": 65,
+      "downloads": 106,
+      "peakDownloads": 65
     },
     {
       "schema": 1,
@@ -1060,9 +1060,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.2/DW2R-Shipset-Colors-v3.1.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.2/DW2R-Shipset-Colors-v3.1.2.preview.jpg",
       "publishedAt": "2026-12-10T03:44:56Z",
-      "latestDownloads": 36,
-      "downloads": 186,
-      "peakDownloads": 36
+      "latestDownloads": 37,
+      "downloads": 187,
+      "peakDownloads": 37
     },
     {
       "schema": 1,
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.preview.jpg",
       "publishedAt": "2026-12-20T23:09:31Z",
-      "latestDownloads": 5,
-      "downloads": 304,
+      "latestDownloads": 6,
+      "downloads": 305,
       "peakDownloads": 45
     },
     {
@@ -2610,8 +2610,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.preview.jpg",
       "publishedAt": "2026-12-17T18:00:34Z",
-      "latestDownloads": 13,
-      "downloads": 134,
+      "latestDownloads": 14,
+      "downloads": 135,
       "peakDownloads": 23
     },
     {
@@ -2724,9 +2724,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-Translation-French-v1.0.0/XL-Translation-French-v1.0.0.preview.png",
       "publishedAt": "2026-12-19T01:42:39Z",
-      "latestDownloads": 5,
-      "downloads": 5,
-      "peakDownloads": 5
+      "latestDownloads": 6,
+      "downloads": 6,
+      "peakDownloads": 6
     },
     {
       "schema": 1,
