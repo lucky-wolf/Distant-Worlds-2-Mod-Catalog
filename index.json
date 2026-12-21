@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-21T18:26:57Z",
+  "generated": "2026-12-21T20:25:17Z",
   "mods": [
     {
       "schema": 1,
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.preview.jpg",
       "publishedAt": "2026-12-20T23:09:31Z",
-      "latestDownloads": 25,
-      "downloads": 326,
+      "latestDownloads": 27,
+      "downloads": 328,
       "peakDownloads": 46
     },
     {
@@ -1483,8 +1483,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Positronic-Matrix-v1.0.17/Positronic-Matrix-v1.0.17.preview.png",
       "publishedAt": "2026-12-17T20:53:19Z",
-      "latestDownloads": 24,
-      "downloads": 224,
+      "latestDownloads": 25,
+      "downloads": 225,
       "peakDownloads": 29
     },
     {
@@ -1642,9 +1642,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.83/Settings-Keeper-v1.0.83.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Settings-Keeper-v1.0.83/Settings-Keeper-v1.0.83.preview.jpg",
       "publishedAt": "2026-12-17T20:53:30Z",
-      "latestDownloads": 21,
-      "downloads": 392,
-      "peakDownloads": 21
+      "latestDownloads": 22,
+      "downloads": 393,
+      "peakDownloads": 22
     },
     {
       "schema": 1,
