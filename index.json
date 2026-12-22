@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T09:27:15Z",
+  "generated": "2026-12-22T10:24:29Z",
   "mods": [
     {
       "schema": 1,
@@ -219,9 +219,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.preview.png",
       "publishedAt": "2026-12-18T15:57:06Z",
-      "latestDownloads": 19,
-      "downloads": 174,
-      "peakDownloads": 19
+      "latestDownloads": 20,
+      "downloads": 175,
+      "peakDownloads": 20
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.preview.jpg",
       "publishedAt": "2026-12-22T04:06:45Z",
-      "latestDownloads": 12,
-      "downloads": 416,
+      "latestDownloads": 14,
+      "downloads": 418,
       "peakDownloads": 45
     },
     {
