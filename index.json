@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T20:26:12Z",
+  "generated": "2026-12-22T21:24:25Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
         "code",
         "art"
       ],
-      "version": "1.0.27",
-      "tag": "DW2R-Galaxy-View-v1.0.27",
+      "version": "1.0.28",
+      "tag": "DW2R-Galaxy-View-v1.0.28",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3840104109,
@@ -325,10 +325,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Galaxy-View-v1.0.27.zip",
-      "size": 3396795,
-      "sha256": "c56a110bf8d1fee08dfff41a2b1088a2ca465954159c5f5c6324e060b1b4f705",
-      "publishedUtc": "2026-12-22T04:06:42Z",
+      "zip": "DW2R-Galaxy-View-v1.0.28.zip",
+      "size": 3397163,
+      "sha256": "cd7fcae1be1440528958912fda4f3c07c72a1c5d0576d30a453fdcdb9644336c",
+      "publishedUtc": "2026-12-22T20:46:46Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -336,12 +336,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.27",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.preview.jpg",
-      "publishedAt": "2026-12-22T04:06:45Z",
-      "latestDownloads": 22,
-      "downloads": 428,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.28",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.preview.jpg",
+      "publishedAt": "2026-12-22T20:46:50Z",
+      "latestDownloads": 1,
+      "downloads": 430,
       "peakDownloads": 45
     },
     {
