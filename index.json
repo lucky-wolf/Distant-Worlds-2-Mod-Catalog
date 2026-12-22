@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T11:25:06Z",
+  "generated": "2026-12-22T13:24:45Z",
   "mods": [
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.preview.jpg",
       "publishedAt": "2026-12-22T04:06:45Z",
-      "latestDownloads": 15,
-      "downloads": 419,
+      "latestDownloads": 16,
+      "downloads": 420,
       "peakDownloads": 45
     },
     {
