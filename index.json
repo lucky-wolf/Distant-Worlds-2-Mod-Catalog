@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T02:29:32Z",
+  "generated": "2026-12-22T03:27:19Z",
   "mods": [
     {
       "schema": 1,
@@ -304,8 +304,8 @@
         "code",
         "art"
       ],
-      "version": "1.0.25",
-      "tag": "DW2R-Galaxy-View-v1.0.25",
+      "version": "1.0.26",
+      "tag": "DW2R-Galaxy-View-v1.0.26",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3840104109,
@@ -325,10 +325,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Galaxy-View-v1.0.25.zip",
-      "size": 3441569,
-      "sha256": "223bdba05630b1cd1c9928a858650093089ee18eeb33460501df6fbdbf3a9207",
-      "publishedUtc": "2026-12-20T23:14:48Z",
+      "zip": "DW2R-Galaxy-View-v1.0.26.zip",
+      "size": 3396022,
+      "sha256": "dcb10b8031b4998b3f18a01be60913e4c5c656098441fd09465fb0fc2278d306",
+      "publishedUtc": "2026-12-22T03:18:50Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -336,11 +336,11 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.25",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.25/DW2R-Galaxy-View-v1.0.25.preview.jpg",
-      "publishedAt": "2026-12-20T23:14:52Z",
-      "latestDownloads": 28,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Galaxy-View-v1.0.26",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.26/DW2R-Galaxy-View-v1.0.26.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.26/DW2R-Galaxy-View-v1.0.26.preview.jpg",
+      "publishedAt": "2026-12-22T03:18:54Z",
+      "latestDownloads": 0,
       "downloads": 400,
       "peakDownloads": 45
     },
@@ -1590,9 +1590,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Save-Vault-v1.0.2/Save-Vault-v1.0.2.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Save-Vault-v1.0.2/Save-Vault-v1.0.2.preview.jpg",
       "publishedAt": "2026-12-17T18:02:24Z",
-      "latestDownloads": 8,
-      "downloads": 16,
-      "peakDownloads": 8
+      "latestDownloads": 9,
+      "downloads": 17,
+      "peakDownloads": 9
     },
     {
       "schema": 1,
