@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T18:29:51Z",
+  "generated": "2026-12-22T20:26:12Z",
   "mods": [
     {
       "schema": 1,
@@ -255,9 +255,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.2/DW2R-Comms-v0.6.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.2/DW2R-Comms-v0.6.2.preview.jpg",
       "publishedAt": "2026-12-21T04:30:40Z",
-      "latestDownloads": 12,
-      "downloads": 18,
-      "peakDownloads": 12
+      "latestDownloads": 13,
+      "downloads": 19,
+      "peakDownloads": 13
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.27/DW2R-Galaxy-View-v1.0.27.preview.jpg",
       "publishedAt": "2026-12-22T04:06:45Z",
-      "latestDownloads": 21,
-      "downloads": 427,
+      "latestDownloads": 22,
+      "downloads": 428,
       "peakDownloads": 45
     },
     {
@@ -807,9 +807,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Ikkuro-v1.0.0/DW2R-Ship-Textures-Ikkuro-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Ikkuro-v1.0.0/DW2R-Ship-Textures-Ikkuro-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-13T20:27:58Z",
-      "latestDownloads": 21,
-      "downloads": 21,
-      "peakDownloads": 21
+      "latestDownloads": 22,
+      "downloads": 22,
+      "peakDownloads": 22
     },
     {
       "schema": 1,
@@ -1832,9 +1832,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.preview.jpg",
       "publishedAt": "2026-12-17T18:03:01Z",
-      "latestDownloads": 36,
-      "downloads": 266,
-      "peakDownloads": 36
+      "latestDownloads": 37,
+      "downloads": 267,
+      "peakDownloads": 37
     },
     {
       "schema": 1,
