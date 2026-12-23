@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T09:24:26Z",
+  "generated": "2026-12-23T10:27:47Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.4/DW2R-Comms-v0.6.4.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.4/DW2R-Comms-v0.6.4.preview.jpg",
       "publishedAt": "2026-12-22T23:05:54Z",
-      "latestDownloads": 9,
-      "downloads": 30,
+      "latestDownloads": 10,
+      "downloads": 31,
       "peakDownloads": 13
     },
     {
@@ -291,8 +291,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.preview.jpg",
       "publishedAt": "2026-12-22T23:20:52Z",
-      "latestDownloads": 16,
-      "downloads": 133,
+      "latestDownloads": 17,
+      "downloads": 134,
       "peakDownloads": 40
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.preview.jpg",
       "publishedAt": "2026-12-22T20:46:50Z",
-      "latestDownloads": 16,
-      "downloads": 447,
+      "latestDownloads": 18,
+      "downloads": 449,
       "peakDownloads": 45
     },
     {
@@ -1060,8 +1060,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.preview.jpg",
       "publishedAt": "2026-12-22T23:21:51Z",
-      "latestDownloads": 10,
-      "downloads": 205,
+      "latestDownloads": 11,
+      "downloads": 206,
       "peakDownloads": 45
     },
     {
