@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-22T23:24:11Z",
+  "generated": "2026-12-23T00:43:01Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.4/DW2R-Comms-v0.6.4.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.4/DW2R-Comms-v0.6.4.preview.jpg",
       "publishedAt": "2026-12-22T23:05:54Z",
-      "latestDownloads": 0,
-      "downloads": 20,
+      "latestDownloads": 3,
+      "downloads": 23,
       "peakDownloads": 13
     },
     {
@@ -291,8 +291,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.preview.jpg",
       "publishedAt": "2026-12-22T23:20:52Z",
-      "latestDownloads": 0,
-      "downloads": 115,
+      "latestDownloads": 4,
+      "downloads": 119,
       "peakDownloads": 38
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.preview.jpg",
       "publishedAt": "2026-12-22T20:46:50Z",
-      "latestDownloads": 4,
-      "downloads": 433,
+      "latestDownloads": 5,
+      "downloads": 434,
       "peakDownloads": 45
     },
     {
@@ -376,9 +376,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ground-Units-v1.1.10/DW2R-Ground-Units-v1.1.10.preview.jpg",
       "publishedAt": "2026-12-13T16:29:04Z",
-      "latestDownloads": 55,
-      "downloads": 146,
-      "peakDownloads": 55
+      "latestDownloads": 56,
+      "downloads": 147,
+      "peakDownloads": 56
     },
     {
       "schema": 1,
@@ -419,9 +419,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.preview.jpg",
       "publishedAt": "2026-11-30T21:28:13Z",
-      "latestDownloads": 70,
-      "downloads": 105,
-      "peakDownloads": 70
+      "latestDownloads": 71,
+      "downloads": 106,
+      "peakDownloads": 71
     },
     {
       "schema": 1,
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-21T05:33:06Z",
-      "latestDownloads": 25,
-      "downloads": 132,
+      "latestDownloads": 26,
+      "downloads": 133,
       "peakDownloads": 66
     },
     {
@@ -490,9 +490,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.1/DW2R-Planets-And-Stars-v1.12.1.preview.jpg",
       "publishedAt": "2026-12-16T20:12:42Z",
-      "latestDownloads": 54,
-      "downloads": 287,
-      "peakDownloads": 54
+      "latestDownloads": 55,
+      "downloads": 288,
+      "peakDownloads": 55
     },
     {
       "schema": 1,
@@ -527,9 +527,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.preview.jpg",
       "publishedAt": "2026-11-30T21:18:50Z",
-      "latestDownloads": 76,
-      "downloads": 110,
-      "peakDownloads": 76
+      "latestDownloads": 77,
+      "downloads": 111,
+      "peakDownloads": 77
     },
     {
       "schema": 1,
@@ -772,9 +772,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.3/DW2R-Ship-Textures-Human-v1.1.3.preview.jpg",
       "publishedAt": "2026-12-13T02:04:10Z",
-      "latestDownloads": 32,
-      "downloads": 110,
-      "peakDownloads": 32
+      "latestDownloads": 33,
+      "downloads": 111,
+      "peakDownloads": 33
     },
     {
       "schema": 1,
@@ -1060,8 +1060,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.preview.jpg",
       "publishedAt": "2026-12-22T23:21:51Z",
-      "latestDownloads": 0,
-      "downloads": 193,
+      "latestDownloads": 2,
+      "downloads": 195,
       "peakDownloads": 43
     },
     {
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.46/DW2R-Visual-Effects-v1.0.46.preview.jpg",
       "publishedAt": "2026-12-20T23:09:31Z",
-      "latestDownloads": 34,
-      "downloads": 335,
+      "latestDownloads": 35,
+      "downloads": 336,
       "peakDownloads": 46
     },
     {
