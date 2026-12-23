@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T19:24:04Z",
+  "generated": "2026-12-23T20:25:57Z",
   "mods": [
     {
       "schema": 1,
@@ -291,8 +291,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Flags-v1.1.2/DW2R-Flags-v1.1.2.preview.jpg",
       "publishedAt": "2026-12-22T23:20:52Z",
-      "latestDownloads": 20,
-      "downloads": 137,
+      "latestDownloads": 21,
+      "downloads": 138,
       "peakDownloads": 40
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.28/DW2R-Galaxy-View-v1.0.28.preview.jpg",
       "publishedAt": "2026-12-22T20:46:50Z",
-      "latestDownloads": 25,
-      "downloads": 456,
+      "latestDownloads": 26,
+      "downloads": 457,
       "peakDownloads": 45
     },
     {
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.preview.jpg",
       "publishedAt": "2026-12-23T19:20:41Z",
-      "latestDownloads": 0,
-      "downloads": 341,
+      "latestDownloads": 6,
+      "downloads": 347,
       "peakDownloads": 47
     },
     {
