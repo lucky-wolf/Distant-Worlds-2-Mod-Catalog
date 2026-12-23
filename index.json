@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-23T17:24:50Z",
+  "generated": "2026-12-23T18:27:48Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.5/DW2R-Comms-v0.6.5.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v0.6.5/DW2R-Comms-v0.6.5.preview.jpg",
       "publishedAt": "2026-12-23T14:59:43Z",
-      "latestDownloads": 3,
-      "downloads": 35,
+      "latestDownloads": 5,
+      "downloads": 37,
       "peakDownloads": 13
     },
     {
@@ -1261,9 +1261,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Galactic-Genesis-v1.0.54/Galactic-Genesis-v1.0.54.preview.jpg",
       "publishedAt": "2026-12-17T18:02:39Z",
-      "latestDownloads": 27,
-      "downloads": 248,
-      "peakDownloads": 27
+      "latestDownloads": 28,
+      "downloads": 249,
+      "peakDownloads": 28
     },
     {
       "schema": 1,
@@ -1313,9 +1313,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.preview.jpg",
       "publishedAt": "2026-12-17T18:02:47Z",
-      "latestDownloads": 19,
-      "downloads": 180,
-      "peakDownloads": 19
+      "latestDownloads": 20,
+      "downloads": 181,
+      "peakDownloads": 20
     },
     {
       "schema": 1,
@@ -1364,9 +1364,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Music-Box-v1.0.22/Music-Box-v1.0.22.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Music-Box-v1.0.22/Music-Box-v1.0.22.preview.jpg",
       "publishedAt": "2026-12-17T18:03:23Z",
-      "latestDownloads": 11,
-      "downloads": 93,
-      "peakDownloads": 11
+      "latestDownloads": 12,
+      "downloads": 94,
+      "peakDownloads": 12
     },
     {
       "schema": 1,
@@ -2417,8 +2417,8 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Russian-v1.0.48/Translation-Pack-Russian-v1.0.48.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Translation-Pack-Russian-v1.0.48/Translation-Pack-Russian-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-18T03:07:33Z",
-      "latestDownloads": 5,
-      "downloads": 73,
+      "latestDownloads": 6,
+      "downloads": 74,
       "peakDownloads": 6
     },
     {
