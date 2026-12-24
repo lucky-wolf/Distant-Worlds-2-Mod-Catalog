@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T12:30:52Z",
+  "generated": "2026-12-24T14:25:00Z",
   "mods": [
     {
       "schema": 1,
@@ -219,9 +219,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/DW2-Mod-Launcher-v1.1.20/DW2-Mod-Launcher-v1.1.20.preview.png",
       "publishedAt": "2026-12-18T15:57:06Z",
-      "latestDownloads": 23,
-      "downloads": 178,
-      "peakDownloads": 23
+      "latestDownloads": 24,
+      "downloads": 179,
+      "peakDownloads": 24
     },
     {
       "schema": 1,
