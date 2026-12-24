@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-24T19:26:03Z",
+  "generated": "2026-12-24T20:24:27Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-24T17:28:30Z",
-      "latestDownloads": 2,
-      "downloads": 46,
+      "latestDownloads": 4,
+      "downloads": 48,
       "peakDownloads": 13
     },
     {
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.preview.jpg",
       "publishedAt": "2026-12-24T17:48:40Z",
-      "latestDownloads": 6,
-      "downloads": 468,
+      "latestDownloads": 7,
+      "downloads": 469,
       "peakDownloads": 45
     },
     {
