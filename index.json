@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T05:25:13Z",
+  "generated": "2026-12-25T06:35:47Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-24T17:28:30Z",
-      "latestDownloads": 9,
-      "downloads": 53,
+      "latestDownloads": 10,
+      "downloads": 54,
       "peakDownloads": 13
     },
     {
