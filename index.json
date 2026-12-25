@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T19:23:52Z",
+  "generated": "2026-12-25T21:25:27Z",
   "mods": [
     {
       "schema": 1,
@@ -947,9 +947,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Teekan-v1.0.2/DW2R-Ship-Textures-Teekan-v1.0.2.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Teekan-v1.0.2/DW2R-Ship-Textures-Teekan-v1.0.2.preview.jpg",
       "publishedAt": "2026-12-12T17:43:10Z",
-      "latestDownloads": 31,
-      "downloads": 56,
-      "peakDownloads": 31
+      "latestDownloads": 32,
+      "downloads": 57,
+      "peakDownloads": 32
     },
     {
       "schema": 1,
@@ -1017,8 +1017,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Zenox-v1.0.7/DW2R-Ship-Textures-Zenox-v1.0.7.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Zenox-v1.0.7/DW2R-Ship-Textures-Zenox-v1.0.7.preview.jpg",
       "publishedAt": "2026-12-25T06:47:16Z",
-      "latestDownloads": 13,
-      "downloads": 96,
+      "latestDownloads": 14,
+      "downloads": 97,
       "peakDownloads": 29
     },
     {
