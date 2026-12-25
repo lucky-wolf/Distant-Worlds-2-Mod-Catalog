@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T01:23:38Z",
+  "generated": "2026-12-25T03:27:49Z",
   "mods": [
     {
       "schema": 1,
@@ -419,9 +419,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.preview.jpg",
       "publishedAt": "2026-11-30T21:28:13Z",
-      "latestDownloads": 76,
-      "downloads": 111,
-      "peakDownloads": 76
+      "latestDownloads": 78,
+      "downloads": 113,
+      "peakDownloads": 78
     },
     {
       "schema": 1,
@@ -2610,9 +2610,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/XL-v1.36.26/XL-v1.36.26.preview.jpg",
       "publishedAt": "2026-12-17T18:00:34Z",
-      "latestDownloads": 24,
-      "downloads": 145,
-      "peakDownloads": 24
+      "latestDownloads": 26,
+      "downloads": 147,
+      "peakDownloads": 26
     },
     {
       "schema": 1,
