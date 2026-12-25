@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T22:24:55Z",
+  "generated": "2026-12-25T23:25:01Z",
   "mods": [
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.preview.jpg",
       "publishedAt": "2026-12-24T17:48:40Z",
-      "latestDownloads": 27,
-      "downloads": 490,
+      "latestDownloads": 28,
+      "downloads": 491,
       "peakDownloads": 45
     },
     {
@@ -491,7 +491,7 @@
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.preview.jpg",
       "publishedAt": "2026-12-25T06:42:32Z",
       "latestDownloads": 22,
-      "downloads": 322,
+      "downloads": 323,
       "peakDownloads": 65
     },
     {
@@ -527,9 +527,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Resources-v1.3.8/DW2R-Resources-v1.3.8.preview.jpg",
       "publishedAt": "2026-11-30T21:18:50Z",
-      "latestDownloads": 88,
-      "downloads": 122,
-      "peakDownloads": 88
+      "latestDownloads": 89,
+      "downloads": 123,
+      "peakDownloads": 89
     },
     {
       "schema": 1,
@@ -737,8 +737,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Haakonish-v1.0.1/DW2R-Ship-Textures-Haakonish-v1.0.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Haakonish-v1.0.1/DW2R-Ship-Textures-Haakonish-v1.0.1.preview.jpg",
       "publishedAt": "2026-12-25T06:48:39Z",
-      "latestDownloads": 13,
-      "downloads": 38,
+      "latestDownloads": 14,
+      "downloads": 39,
       "peakDownloads": 25
     },
     {
