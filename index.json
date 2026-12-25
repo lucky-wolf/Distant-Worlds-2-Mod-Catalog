@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-25T21:25:27Z",
+  "generated": "2026-12-25T22:24:55Z",
   "mods": [
     {
       "schema": 1,
@@ -255,9 +255,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-24T17:28:30Z",
-      "latestDownloads": 14,
-      "downloads": 58,
-      "peakDownloads": 14
+      "latestDownloads": 15,
+      "downloads": 59,
+      "peakDownloads": 15
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.29/DW2R-Galaxy-View-v1.0.29.preview.jpg",
       "publishedAt": "2026-12-24T17:48:40Z",
-      "latestDownloads": 26,
-      "downloads": 489,
+      "latestDownloads": 27,
+      "downloads": 490,
       "peakDownloads": 45
     },
     {
@@ -490,8 +490,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.preview.jpg",
       "publishedAt": "2026-12-25T06:42:32Z",
-      "latestDownloads": 21,
-      "downloads": 321,
+      "latestDownloads": 22,
+      "downloads": 322,
       "peakDownloads": 65
     },
     {
@@ -737,8 +737,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Haakonish-v1.0.1/DW2R-Ship-Textures-Haakonish-v1.0.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Haakonish-v1.0.1/DW2R-Ship-Textures-Haakonish-v1.0.1.preview.jpg",
       "publishedAt": "2026-12-25T06:48:39Z",
-      "latestDownloads": 12,
-      "downloads": 37,
+      "latestDownloads": 13,
+      "downloads": 38,
       "peakDownloads": 25
     },
     {
@@ -772,8 +772,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.4/DW2R-Ship-Textures-Human-v1.1.4.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Human-v1.1.4/DW2R-Ship-Textures-Human-v1.1.4.preview.jpg",
       "publishedAt": "2026-12-25T06:46:19Z",
-      "latestDownloads": 13,
-      "downloads": 131,
+      "latestDownloads": 14,
+      "downloads": 132,
       "peakDownloads": 40
     },
     {
@@ -842,8 +842,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Mortalen-v1.1.3/DW2R-Ship-Textures-Mortalen-v1.1.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Mortalen-v1.1.3/DW2R-Ship-Textures-Mortalen-v1.1.3.preview.jpg",
       "publishedAt": "2026-12-25T06:47:51Z",
-      "latestDownloads": 11,
-      "downloads": 88,
+      "latestDownloads": 12,
+      "downloads": 89,
       "peakDownloads": 27
     },
     {
@@ -1017,8 +1017,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Zenox-v1.0.7/DW2R-Ship-Textures-Zenox-v1.0.7.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Ship-Textures-Zenox-v1.0.7/DW2R-Ship-Textures-Zenox-v1.0.7.preview.jpg",
       "publishedAt": "2026-12-25T06:47:16Z",
-      "latestDownloads": 14,
-      "downloads": 97,
+      "latestDownloads": 15,
+      "downloads": 98,
       "peakDownloads": 29
     },
     {
@@ -1138,8 +1138,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.preview.jpg",
       "publishedAt": "2026-12-23T19:20:41Z",
-      "latestDownloads": 35,
-      "downloads": 377,
+      "latestDownloads": 37,
+      "downloads": 379,
       "peakDownloads": 47
     },
     {
