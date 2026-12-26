@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-26T01:24:50Z",
+  "generated": "2026-12-26T03:25:59Z",
   "mods": [
     {
       "schema": 1,
@@ -490,8 +490,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.preview.jpg",
       "publishedAt": "2026-12-25T06:42:32Z",
-      "latestDownloads": 24,
-      "downloads": 325,
+      "latestDownloads": 26,
+      "downloads": 327,
       "peakDownloads": 65
     },
     {
@@ -1364,9 +1364,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Music-Box-v1.0.22/Music-Box-v1.0.22.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Music-Box-v1.0.22/Music-Box-v1.0.22.preview.jpg",
       "publishedAt": "2026-12-17T18:03:23Z",
-      "latestDownloads": 14,
-      "downloads": 96,
-      "peakDownloads": 14
+      "latestDownloads": 15,
+      "downloads": 97,
+      "peakDownloads": 15
     },
     {
       "schema": 1,
