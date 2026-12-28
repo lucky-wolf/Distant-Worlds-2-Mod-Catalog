@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-28T17:24:46Z",
+  "generated": "2026-12-28T18:28:20Z",
   "mods": [
     {
       "schema": 1,
@@ -128,9 +128,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.49/Diplomatic-Corps-v1.0.49.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Diplomatic-Corps-v1.0.49/Diplomatic-Corps-v1.0.49.preview.jpg",
       "publishedAt": "2026-12-18T02:51:59Z",
-      "latestDownloads": 44,
-      "downloads": 338,
-      "peakDownloads": 44
+      "latestDownloads": 45,
+      "downloads": 339,
+      "peakDownloads": 45
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.30/DW2R-Galaxy-View-v1.0.30.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.30/DW2R-Galaxy-View-v1.0.30.preview.jpg",
       "publishedAt": "2026-12-26T15:04:07Z",
-      "latestDownloads": 31,
-      "downloads": 538,
+      "latestDownloads": 32,
+      "downloads": 539,
       "peakDownloads": 45
     },
     {
@@ -1313,9 +1313,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Independence-Day-v1.0.39/Independence-Day-v1.0.39.preview.jpg",
       "publishedAt": "2026-12-17T18:02:47Z",
-      "latestDownloads": 26,
-      "downloads": 187,
-      "peakDownloads": 26
+      "latestDownloads": 27,
+      "downloads": 188,
+      "peakDownloads": 27
     },
     {
       "schema": 1,
@@ -2574,9 +2574,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.57/War-Chest-v1.0.57.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/War-Chest-v1.0.57/War-Chest-v1.0.57.preview.jpg",
       "publishedAt": "2026-12-18T02:52:20Z",
-      "latestDownloads": 57,
-      "downloads": 399,
-      "peakDownloads": 57
+      "latestDownloads": 58,
+      "downloads": 400,
+      "peakDownloads": 58
     },
     {
       "schema": 1,
