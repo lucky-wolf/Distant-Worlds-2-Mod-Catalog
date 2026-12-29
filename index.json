@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-29T00:48:26Z",
+  "generated": "2026-12-29T01:34:22Z",
   "mods": [
     {
       "schema": 1,
@@ -255,9 +255,9 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.0/DW2R-Comms-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-24T17:28:30Z",
-      "latestDownloads": 23,
-      "downloads": 68,
-      "peakDownloads": 23
+      "latestDownloads": 24,
+      "downloads": 69,
+      "peakDownloads": 24
     },
     {
       "schema": 1,
@@ -340,8 +340,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.30/DW2R-Galaxy-View-v1.0.30.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Galaxy-View-v1.0.30/DW2R-Galaxy-View-v1.0.30.preview.jpg",
       "publishedAt": "2026-12-26T15:04:07Z",
-      "latestDownloads": 38,
-      "downloads": 545,
+      "latestDownloads": 39,
+      "downloads": 546,
       "peakDownloads": 45
     },
     {
@@ -490,8 +490,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Planets-And-Stars-v1.12.3/DW2R-Planets-And-Stars-v1.12.3.preview.jpg",
       "publishedAt": "2026-12-25T06:42:32Z",
-      "latestDownloads": 49,
-      "downloads": 356,
+      "latestDownloads": 50,
+      "downloads": 357,
       "peakDownloads": 66
     },
     {
@@ -1208,9 +1208,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Freighter-Logistics-v1.0.71/Freighter-Logistics-v1.0.71.preview.png",
       "publishedAt": "2026-12-18T02:52:37Z",
-      "latestDownloads": 55,
-      "downloads": 374,
-      "peakDownloads": 55
+      "latestDownloads": 56,
+      "downloads": 375,
+      "peakDownloads": 56
     },
     {
       "schema": 1,
@@ -1730,9 +1730,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Ship-Logistics-v1.0.112/Ship-Logistics-v1.0.112.preview.png",
       "publishedAt": "2026-12-18T02:53:15Z",
-      "latestDownloads": 60,
-      "downloads": 527,
-      "peakDownloads": 60
+      "latestDownloads": 61,
+      "downloads": 528,
+      "peakDownloads": 61
     },
     {
       "schema": 1,
@@ -1786,9 +1786,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Spies-Have-Limits-v1.0.35/Spies-Have-Limits-v1.0.35.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Spies-Have-Limits-v1.0.35/Spies-Have-Limits-v1.0.35.preview.png",
       "publishedAt": "2026-12-18T03:18:12Z",
-      "latestDownloads": 37,
-      "downloads": 209,
-      "peakDownloads": 37
+      "latestDownloads": 38,
+      "downloads": 210,
+      "peakDownloads": 38
     },
     {
       "schema": 1,
@@ -2499,9 +2499,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Troop-Logistics-v1.0.82/Troop-Logistics-v1.0.82.preview.jpg",
       "publishedAt": "2026-12-18T03:06:51Z",
-      "latestDownloads": 61,
-      "downloads": 438,
-      "peakDownloads": 61
+      "latestDownloads": 62,
+      "downloads": 439,
+      "peakDownloads": 62
     },
     {
       "schema": 1,
