@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T13:26:05Z",
+  "generated": "2026-12-30T14:27:25Z",
   "mods": [
     {
       "schema": 1,
@@ -389,8 +389,8 @@
         "code",
         "xml"
       ],
-      "version": "1.3.5",
-      "tag": "DW2R-Lighting-v1.3.5",
+      "version": "1.3.6",
+      "tag": "DW2R-Lighting-v1.3.6",
       "author": "salemonz",
       "shortDescription": "Ships lit by their star: a bright side and a dark side, real shadows on the hull, and filmic color. Inspired by EVE Online.",
       "workshopId": 3836570075,
@@ -404,10 +404,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Lighting-v1.3.5.zip",
-      "size": 1790845,
-      "sha256": "c577a475aa89733468d4a9746a2dcb4ffc9044697ff2b218c6f7871d1038fd1e",
-      "publishedUtc": "2026-11-30T21:28:09Z",
+      "zip": "DW2R-Lighting-v1.3.6.zip",
+      "size": 1794355,
+      "sha256": "9b0cfd49c8d1e2047a80807593c427da3adb3e97b5337c9e6ea6e346733e6c09",
+      "publishedUtc": "2026-12-30T14:03:44Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -415,12 +415,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.5",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.5/DW2R-Lighting-v1.3.5.preview.jpg",
-      "publishedAt": "2026-11-30T21:28:13Z",
-      "latestDownloads": 98,
-      "downloads": 133,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Lighting-v1.3.6",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.preview.jpg",
+      "publishedAt": "2026-12-30T14:03:51Z",
+      "latestDownloads": 1,
+      "downloads": 134,
       "peakDownloads": 98
     },
     {
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.preview.jpg",
       "publishedAt": "2026-12-21T05:33:06Z",
-      "latestDownloads": 57,
-      "downloads": 167,
+      "latestDownloads": 58,
+      "downloads": 168,
       "peakDownloads": 69
     },
     {
@@ -1030,8 +1030,8 @@
         "code",
         "art"
       ],
-      "version": "3.1.3",
-      "tag": "DW2R-Shipset-Colors-v3.1.3",
+      "version": "3.2.0",
+      "tag": "DW2R-Shipset-Colors-v3.2.0",
       "author": "salemonz",
       "shortDescription": "Ships take their empire's color, for every race. Pick each empire's ship color at new game setup or in the Game Editor. The engine behind Refreshed Ship Textures and Refreshed Vanilla Texture Color Schemes.",
       "workshopId": 3833408745,
@@ -1045,10 +1045,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Shipset-Colors-v3.1.3.zip",
-      "size": 81101481,
-      "sha256": "9f65dded49c77ad50e69c001bb9cf081413eb98a7713b7953cdbd8144db8314c",
-      "publishedUtc": "2026-12-22T23:21:39Z",
+      "zip": "DW2R-Shipset-Colors-v3.2.0.zip",
+      "size": 81163656,
+      "sha256": "c9d1507bfa83c7d23aab66c46a8fba6222c7a1008725fd020f1ec4d275766f0c",
+      "publishedUtc": "2026-12-30T14:03:09Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -1056,12 +1056,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.1.3",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.1.3/DW2R-Shipset-Colors-v3.1.3.preview.jpg",
-      "publishedAt": "2026-12-22T23:21:51Z",
-      "latestDownloads": 39,
-      "downloads": 234,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.2.0",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.preview.jpg",
+      "publishedAt": "2026-12-30T14:03:19Z",
+      "latestDownloads": 1,
+      "downloads": 235,
       "peakDownloads": 45
     },
     {
@@ -1115,18 +1115,18 @@
         "code",
         "art"
       ],
-      "version": "1.0.47",
-      "tag": "DW2R-Visual-Effects-v1.0.47",
+      "version": "1.0.48",
+      "tag": "DW2R-Visual-Effects-v1.0.48",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3835033391,
       "minLauncherVersion": "",
       "tags": [],
       "dependencies": [],
-      "zip": "DW2R-Visual-Effects-v1.0.47.zip",
-      "size": 23393099,
-      "sha256": "d47aef2c4aaae84779513d09c06ae0aeff3391292d1e62094b151279c9c55469",
-      "publishedUtc": "2026-12-23T19:20:27Z",
+      "zip": "DW2R-Visual-Effects-v1.0.48.zip",
+      "size": 23406814,
+      "sha256": "ab269b488cddd6aa29c276815653bd551def2d7b5b0e9082f81ac7d571214b30",
+      "publishedUtc": "2026-12-30T14:04:09Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -1134,13 +1134,13 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.47",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.47/DW2R-Visual-Effects-v1.0.47.preview.jpg",
-      "publishedAt": "2026-12-23T19:20:41Z",
-      "latestDownloads": 54,
-      "downloads": 401,
-      "peakDownloads": 54
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Visual-Effects-v1.0.48",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.preview.jpg",
+      "publishedAt": "2026-12-30T14:04:30Z",
+      "latestDownloads": 1,
+      "downloads": 403,
+      "peakDownloads": 55
     },
     {
       "schema": 1,
