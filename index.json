@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T20:25:04Z",
+  "generated": "2026-12-30T21:26:03Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.1/DW2R-Comms-v1.0.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.1/DW2R-Comms-v1.0.1.preview.jpg",
       "publishedAt": "2026-12-30T19:59:25Z",
-      "latestDownloads": 1,
-      "downloads": 72,
+      "latestDownloads": 3,
+      "downloads": 74,
       "peakDownloads": 26
     },
     {
@@ -1060,8 +1060,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.preview.jpg",
       "publishedAt": "2026-12-30T14:03:19Z",
-      "latestDownloads": 10,
-      "downloads": 244,
+      "latestDownloads": 11,
+      "downloads": 245,
       "peakDownloads": 45
     },
     {
@@ -1180,8 +1180,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-30T14:04:30Z",
-      "latestDownloads": 15,
-      "downloads": 417,
+      "latestDownloads": 16,
+      "downloads": 418,
       "peakDownloads": 55
     },
     {
