@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T16:25:40Z",
+  "generated": "2026-12-30T17:23:57Z",
   "mods": [
     {
       "schema": 1,
@@ -419,8 +419,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.preview.jpg",
       "publishedAt": "2026-12-30T14:03:51Z",
-      "latestDownloads": 3,
-      "downloads": 136,
+      "latestDownloads": 5,
+      "downloads": 138,
       "peakDownloads": 98
     },
     {
@@ -454,8 +454,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.1/DW2R-Orbital-Traffic-v1.0.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.1/DW2R-Orbital-Traffic-v1.0.1.preview.jpg",
       "publishedAt": "2026-12-30T15:00:18Z",
-      "latestDownloads": 4,
-      "downloads": 172,
+      "latestDownloads": 7,
+      "downloads": 175,
       "peakDownloads": 69
     },
     {
@@ -1060,8 +1060,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.preview.jpg",
       "publishedAt": "2026-12-30T14:03:19Z",
-      "latestDownloads": 3,
-      "downloads": 237,
+      "latestDownloads": 5,
+      "downloads": 239,
       "peakDownloads": 45
     },
     {
@@ -1180,8 +1180,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-30T14:04:30Z",
-      "latestDownloads": 4,
-      "downloads": 406,
+      "latestDownloads": 7,
+      "downloads": 409,
       "peakDownloads": 55
     },
     {
