@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T22:25:30Z",
+  "generated": "2026-12-30T23:25:24Z",
   "mods": [
     {
       "schema": 1,
@@ -255,8 +255,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.1/DW2R-Comms-v1.0.1.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Comms-v1.0.1/DW2R-Comms-v1.0.1.preview.jpg",
       "publishedAt": "2026-12-30T19:59:25Z",
-      "latestDownloads": 4,
-      "downloads": 75,
+      "latestDownloads": 5,
+      "downloads": 76,
       "peakDownloads": 26
     },
     {
@@ -1030,8 +1030,8 @@
         "code",
         "art"
       ],
-      "version": "3.2.0",
-      "tag": "DW2R-Shipset-Colors-v3.2.0",
+      "version": "3.2.1",
+      "tag": "DW2R-Shipset-Colors-v3.2.1",
       "author": "salemonz",
       "shortDescription": "Ships take their empire's color, for every race. Pick each empire's ship color at new game setup or in the Game Editor. The engine behind Refreshed Ship Textures and Refreshed Vanilla Texture Color Schemes.",
       "workshopId": 3833408745,
@@ -1045,10 +1045,10 @@
           "required": false
         }
       ],
-      "zip": "DW2R-Shipset-Colors-v3.2.0.zip",
-      "size": 81163656,
-      "sha256": "c9d1507bfa83c7d23aab66c46a8fba6222c7a1008725fd020f1ec4d275766f0c",
-      "publishedUtc": "2026-12-30T14:03:09Z",
+      "zip": "DW2R-Shipset-Colors-v3.2.1.zip",
+      "size": 81164621,
+      "sha256": "9855c434818bb6def3fa1f2f5d944cde0eb139c93d1c3f85f18201650d7da07b",
+      "publishedUtc": "2026-12-30T22:36:14Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -1056,12 +1056,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.2.0",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.preview.jpg",
-      "publishedAt": "2026-12-30T14:03:19Z",
-      "latestDownloads": 12,
-      "downloads": 246,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Colors-v3.2.1",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.1/DW2R-Shipset-Colors-v3.2.1.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.1/DW2R-Shipset-Colors-v3.2.1.preview.jpg",
+      "publishedAt": "2026-12-30T22:37:26Z",
+      "latestDownloads": 1,
+      "downloads": 247,
       "peakDownloads": 45
     },
     {
