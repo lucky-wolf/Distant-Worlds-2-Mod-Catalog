@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-30T14:27:25Z",
+  "generated": "2026-12-30T15:27:35Z",
   "mods": [
     {
       "schema": 1,
@@ -419,8 +419,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.preview.jpg",
       "publishedAt": "2026-12-30T14:03:51Z",
-      "latestDownloads": 1,
-      "downloads": 134,
+      "latestDownloads": 2,
+      "downloads": 135,
       "peakDownloads": 98
     },
     {
@@ -431,18 +431,18 @@
       "kinds": [
         "code"
       ],
-      "version": "1.0.0",
-      "tag": "DW2R-Orbital-Traffic-v1.0.0",
+      "version": "1.0.1",
+      "tag": "DW2R-Orbital-Traffic-v1.0.1",
       "author": "salemonz",
       "shortDescription": "",
       "workshopId": 3842774959,
       "minLauncherVersion": "",
       "tags": [],
       "dependencies": [],
-      "zip": "DW2R-Orbital-Traffic-v1.0.0.zip",
-      "size": 11625538,
-      "sha256": "88360738fbb266b80455662a74add0fb0dcf13eab753bd396d515ca55c465c3f",
-      "publishedUtc": "2026-12-21T05:33:01Z",
+      "zip": "DW2R-Orbital-Traffic-v1.0.1.zip",
+      "size": 11626616,
+      "sha256": "253aea327b1a5337930ea90c90ec06b01205dcdcbc3b028e276b690846aefdae",
+      "publishedUtc": "2026-12-30T15:00:14Z",
       "signedBy": {
         "alg": "ES256",
         "keyId": "4fd83d820b62f292a39f8aedf4913000",
@@ -450,12 +450,12 @@
         "steamId": "76561197977624745"
       },
       "repo": "salemonz/DW2-Refreshed",
-      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v1.0.0",
-      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.zip",
-      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.0/DW2R-Orbital-Traffic-v1.0.0.preview.jpg",
-      "publishedAt": "2026-12-21T05:33:06Z",
-      "latestDownloads": 58,
-      "downloads": 168,
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Orbital-Traffic-v1.0.1",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.1/DW2R-Orbital-Traffic-v1.0.1.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Orbital-Traffic-v1.0.1/DW2R-Orbital-Traffic-v1.0.1.preview.jpg",
+      "publishedAt": "2026-12-30T15:00:18Z",
+      "latestDownloads": 1,
+      "downloads": 169,
       "peakDownloads": 69
     },
     {
@@ -1060,9 +1060,51 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Colors-v3.2.0/DW2R-Shipset-Colors-v3.2.0.preview.jpg",
       "publishedAt": "2026-12-30T14:03:19Z",
-      "latestDownloads": 1,
-      "downloads": 235,
+      "latestDownloads": 2,
+      "downloads": 236,
       "peakDownloads": 45
+    },
+    {
+      "schema": 1,
+      "id": "DW2R-Shipset-Human",
+      "uid": "dc656f3a-e2dd-4b1d-94d2-4b4693bebd85",
+      "name": "DW2R-Shipset-Human",
+      "kinds": [
+        "art"
+      ],
+      "version": "1.0.0",
+      "tag": "DW2R-Shipset-Human-v1.0.0",
+      "author": "salemonz",
+      "shortDescription": "New models for every Human ship and station, with radars that turn, shuttles that fly and shipyards that work. Looks only. Needs Refreshed Shipset Color Framework 3.2.0 or later.",
+      "workshopId": 3866499685,
+      "minLauncherVersion": "",
+      "tags": [],
+      "dependencies": [
+        {
+          "mod": "Refreshed Shipset Color Framework",
+          "uid": "82dd7adb-a944-44dc-a058-a6163a272cde",
+          "workshopId": 3833408745,
+          "required": true
+        }
+      ],
+      "zip": "DW2R-Shipset-Human-v1.0.0.zip",
+      "size": 861082702,
+      "sha256": "3ef4ca0b2311c56a6ac02572587cef8febf8f197bb707d1022e9e36322054528",
+      "publishedUtc": "2026-12-30T14:33:30Z",
+      "signedBy": {
+        "alg": "ES256",
+        "keyId": "4fd83d820b62f292a39f8aedf4913000",
+        "publicKey": "MFkwEwYHKoZIzj0CAQYIKoZIzj0DAQcDQgAEF+8R5cKM/CSswV3qHnZqUUFMaAhY1o4DFIufCKXGYlxXcm9m6KZvfVYBnqmFrmFqxoZ5trRe580zkrd+XYmT8Q==",
+        "steamId": "76561197977624745"
+      },
+      "repo": "salemonz/DW2-Refreshed",
+      "releaseUrl": "https://github.com/salemonz/DW2-Refreshed/releases/tag/DW2R-Shipset-Human-v1.0.0",
+      "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Human-v1.0.0/DW2R-Shipset-Human-v1.0.0.zip",
+      "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Shipset-Human-v1.0.0/DW2R-Shipset-Human-v1.0.0.preview.jpg",
+      "publishedAt": "2026-12-30T14:34:49Z",
+      "latestDownloads": 1,
+      "downloads": 1,
+      "peakDownloads": 1
     },
     {
       "schema": 1,
@@ -1138,8 +1180,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Visual-Effects-v1.0.48/DW2R-Visual-Effects-v1.0.48.preview.jpg",
       "publishedAt": "2026-12-30T14:04:30Z",
-      "latestDownloads": 1,
-      "downloads": 403,
+      "latestDownloads": 3,
+      "downloads": 405,
       "peakDownloads": 55
     },
     {
