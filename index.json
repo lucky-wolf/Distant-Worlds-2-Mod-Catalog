@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generated": "2026-12-31T10:25:38Z",
+  "generated": "2026-12-31T12:29:32Z",
   "mods": [
     {
       "schema": 1,
@@ -419,8 +419,8 @@
       "downloadUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.zip",
       "previewUrl": "https://github.com/salemonz/DW2-Refreshed/releases/download/DW2R-Lighting-v1.3.6/DW2R-Lighting-v1.3.6.preview.jpg",
       "publishedAt": "2026-12-30T14:03:51Z",
-      "latestDownloads": 17,
-      "downloads": 152,
+      "latestDownloads": 18,
+      "downloads": 153,
       "peakDownloads": 100
     },
     {
@@ -1874,9 +1874,9 @@
       "downloadUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.zip",
       "previewUrl": "https://github.com/lucky-wolf/Distant-Worlds-2-Mods/releases/download/Tactical-Savvy-v1.0.38/Tactical-Savvy-v1.0.38.preview.jpg",
       "publishedAt": "2026-12-17T18:03:01Z",
-      "latestDownloads": 67,
-      "downloads": 297,
-      "peakDownloads": 67
+      "latestDownloads": 68,
+      "downloads": 298,
+      "peakDownloads": 68
     },
     {
       "schema": 1,
