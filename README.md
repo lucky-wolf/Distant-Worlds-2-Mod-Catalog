@@ -27,4 +27,4 @@ An author can sign a mod from the launcher (Settings, Signing your mods). The re
 
 Nobody here vouches that a key belongs to a person: the catalog only makes sure one key cannot be replaced by another under the same name or mod without the owner's approval here. The launcher checks the downloaded files against the signature again before installing.
 
-Download counts and release dates come from GitHub.
+Download counts and release dates come from GitHub. The index is rebuilt every hour; a change to a mod is published by that run, while new download counts alone are published once a day.

@@ -24,14 +24,20 @@ jobs:
       - run: python build-index.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-      - name: Commit when the index changed (the generated stamp alone does not count)
+      # Download counts move nearly every hour, so on their own they are published once a day. Anything else (a release, a
+      # changed description, a removed mod) is published by the run that finds it.
+      - name: Commit when the index changed
         run: |
           git add index.json
-          if git diff --cached --quiet -I'"generated"' -- index.json; then
-            echo "no change"
-          else
+          changed() { ! git diff --cached --quiet "$@" -- index.json; }
+          age=$(( $(date +%s) - $(date -d "$(git show HEAD:index.json | jq -r .generated)" +%s) ))
+          # 23 hours, not 24: runs start late by a varying amount, which would otherwise push the daily commit to 25 hours
+          if changed -I'"(generated|downloads|latestDownloads|peakDownloads)":' ||
+             { changed -I'"generated":' && [ "$age" -ge 82800 ]; }; then
             git config user.name "dw2-mod-catalog"
             git config user.email "actions@users.noreply.github.com"
             git commit -m "Update catalog"
             git push
+          else
+            echo "nothing to publish (last published $(( age / 3600 )) h ago)"
           fi
